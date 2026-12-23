@@ -1,0 +1,42 @@
+[
+  {
+    "id": "unGDP",
+    "title": "UN Statistics Division · Current-price GDP (Syria and Yemen)",
+    "url": "https://unstats.un.org/unsd/snaama/Downloads"
+  },
+  {
+    "id": "gcc",
+    "title": "GCC · Foundation and members",
+    "url": "https://gcc-sg.org/en/AboutUs/Pages/FoundingDay.aspx"
+  },
+  {
+    "id": "las",
+    "title": "League of Arab States · Member chronology",
+    "url": "https://www.opensocietyfoundations.org/uploads/ca527652-82a1-4416-80f0-b50424fdcc5f/league-arab-states-manual-20151125.pdf#page=12"
+  },
+  {
+    "id": "las23",
+    "title": "UN · Syria returns to the Arab League",
+    "url": "https://documents.un.org/doc/undoc/gen/g23/155/49/pdf/g2315549.pdf#page=4"
+  },
+  {
+    "id": "oic",
+    "title": "Organisation of Islamic Cooperation · Member dates",
+    "url": "https://www.oic-oci.org/en/members"
+  },
+  {
+    "id": "opec",
+    "title": "OPEC · Membership history through 2024",
+    "url": "https://opec.org/assets/assetdb/children-book-english-1.pdf#page=57"
+  },
+  {
+    "id": "ucdp",
+    "title": "UCDP/PRIO · Armed Conflict Dataset 25.1",
+    "url": "https://ucdp.uu.se/downloads/olddw.html"
+  },
+  {
+    "id": "fh",
+    "title": "Freedom House · Annual country reports",
+    "url": "https://freedomhouse.org/report/freedom-world"
+  }
+]

@@ -1,0 +1,452 @@
+[
+  {
+    "country": "ARE",
+    "year": 2020,
+    "population": 9401038,
+    "source": "pop"
+  },
+  {
+    "country": "ARE",
+    "year": 2021,
+    "population": 9575152,
+    "source": "pop"
+  },
+  {
+    "country": "ARE",
+    "year": 2022,
+    "population": 10074977,
+    "source": "pop"
+  },
+  {
+    "country": "ARE",
+    "year": 2023,
+    "population": 10483751,
+    "source": "pop"
+  },
+  {
+    "country": "ARE",
+    "year": 2024,
+    "population": 10986400,
+    "source": "pop"
+  },
+  {
+    "country": "BHR",
+    "year": 2020,
+    "population": 1472204,
+    "source": "pop"
+  },
+  {
+    "country": "BHR",
+    "year": 2021,
+    "population": 1504365,
+    "source": "pop"
+  },
+  {
+    "country": "BHR",
+    "year": 2022,
+    "population": 1524693,
+    "source": "pop"
+  },
+  {
+    "country": "BHR",
+    "year": 2023,
+    "population": 1577059,
+    "source": "pop"
+  },
+  {
+    "country": "BHR",
+    "year": 2024,
+    "population": 1588670,
+    "source": "pop"
+  },
+  {
+    "country": "EGY",
+    "year": 2020,
+    "population": 109315124,
+    "source": "pop"
+  },
+  {
+    "country": "EGY",
+    "year": 2021,
+    "population": 110957008,
+    "source": "pop"
+  },
+  {
+    "country": "EGY",
+    "year": 2022,
+    "population": 112618250,
+    "source": "pop"
+  },
+  {
+    "country": "EGY",
+    "year": 2023,
+    "population": 114535772,
+    "source": "pop"
+  },
+  {
+    "country": "EGY",
+    "year": 2024,
+    "population": 116538258,
+    "source": "pop"
+  },
+  {
+    "country": "IRQ",
+    "year": 2020,
+    "population": 42116605,
+    "source": "pop"
+  },
+  {
+    "country": "IRQ",
+    "year": 2021,
+    "population": 43071211,
+    "source": "pop"
+  },
+  {
+    "country": "IRQ",
+    "year": 2022,
+    "population": 44070551,
+    "source": "pop"
+  },
+  {
+    "country": "IRQ",
+    "year": 2023,
+    "population": 45074049,
+    "source": "pop"
+  },
+  {
+    "country": "IRQ",
+    "year": 2024,
+    "population": 46042015,
+    "source": "pop"
+  },
+  {
+    "country": "ISR",
+    "year": 2020,
+    "population": 9215100,
+    "source": "pop"
+  },
+  {
+    "country": "ISR",
+    "year": 2021,
+    "population": 9371400,
+    "source": "pop"
+  },
+  {
+    "country": "ISR",
+    "year": 2022,
+    "population": 9557500,
+    "source": "pop"
+  },
+  {
+    "country": "ISR",
+    "year": 2023,
+    "population": 9849000,
+    "source": "pop"
+  },
+  {
+    "country": "ISR",
+    "year": 2024,
+    "population": 10002200,
+    "source": "pop"
+  },
+  {
+    "country": "JOR",
+    "year": 2020,
+    "population": 10865228,
+    "source": "pop"
+  },
+  {
+    "country": "JOR",
+    "year": 2021,
+    "population": 11066356,
+    "source": "pop"
+  },
+  {
+    "country": "JOR",
+    "year": 2022,
+    "population": 11256263,
+    "source": "pop"
+  },
+  {
+    "country": "JOR",
+    "year": 2023,
+    "population": 11439213,
+    "source": "pop"
+  },
+  {
+    "country": "JOR",
+    "year": 2024,
+    "population": 11552876,
+    "source": "pop"
+  },
+  {
+    "country": "KWT",
+    "year": 2020,
+    "population": 4400267,
+    "source": "pop"
+  },
+  {
+    "country": "KWT",
+    "year": 2021,
+    "population": 4360865,
+    "source": "pop"
+  },
+  {
+    "country": "KWT",
+    "year": 2022,
+    "population": 4589643,
+    "source": "pop"
+  },
+  {
+    "country": "KWT",
+    "year": 2023,
+    "population": 4853420,
+    "source": "pop"
+  },
+  {
+    "country": "KWT",
+    "year": 2024,
+    "population": 4897263,
+    "source": "pop"
+  },
+  {
+    "country": "LBN",
+    "year": 2020,
+    "population": 5702398,
+    "source": "pop"
+  },
+  {
+    "country": "LBN",
+    "year": 2021,
+    "population": 5718122,
+    "source": "pop"
+  },
+  {
+    "country": "LBN",
+    "year": 2022,
+    "population": 5744489,
+    "source": "pop"
+  },
+  {
+    "country": "LBN",
+    "year": 2023,
+    "population": 5773493,
+    "source": "pop"
+  },
+  {
+    "country": "LBN",
+    "year": 2024,
+    "population": 5805962,
+    "source": "pop"
+  },
+  {
+    "country": "OMN",
+    "year": 2020,
+    "population": 4522497,
+    "source": "pop"
+  },
+  {
+    "country": "OMN",
+    "year": 2021,
+    "population": 4500424,
+    "source": "pop"
+  },
+  {
+    "country": "OMN",
+    "year": 2022,
+    "population": 4730226,
+    "source": "pop"
+  },
+  {
+    "country": "OMN",
+    "year": 2023,
+    "population": 5049269,
+    "source": "pop"
+  },
+  {
+    "country": "OMN",
+    "year": 2024,
+    "population": 5281538,
+    "source": "pop"
+  },
+  {
+    "country": "PSE",
+    "year": 2020,
+    "population": 4803269,
+    "source": "pop"
+  },
+  {
+    "country": "PSE",
+    "year": 2021,
+    "population": 4922749,
+    "source": "pop"
+  },
+  {
+    "country": "PSE",
+    "year": 2022,
+    "population": 5043612,
+    "source": "pop"
+  },
+  {
+    "country": "PSE",
+    "year": 2023,
+    "population": 5165775,
+    "source": "pop"
+  },
+  {
+    "country": "PSE",
+    "year": 2024,
+    "population": 5289152,
+    "source": "pop"
+  },
+  {
+    "country": "QAT",
+    "year": 2020,
+    "population": 2794148,
+    "source": "pop"
+  },
+  {
+    "country": "QAT",
+    "year": 2021,
+    "population": 2504910,
+    "source": "pop"
+  },
+  {
+    "country": "QAT",
+    "year": 2022,
+    "population": 2657333,
+    "source": "pop"
+  },
+  {
+    "country": "QAT",
+    "year": 2023,
+    "population": 2656032,
+    "source": "pop"
+  },
+  {
+    "country": "QAT",
+    "year": 2024,
+    "population": 2857822,
+    "source": "pop"
+  },
+  {
+    "country": "SAU",
+    "year": 2020,
+    "population": 31552510,
+    "source": "pop"
+  },
+  {
+    "country": "SAU",
+    "year": 2021,
+    "population": 30784383,
+    "source": "pop"
+  },
+  {
+    "country": "SAU",
+    "year": 2022,
+    "population": 32175224,
+    "source": "pop"
+  },
+  {
+    "country": "SAU",
+    "year": 2023,
+    "population": 33702731,
+    "source": "pop"
+  },
+  {
+    "country": "SAU",
+    "year": 2024,
+    "population": 35300280,
+    "source": "pop"
+  },
+  {
+    "country": "SYR",
+    "year": 2020,
+    "population": 21049429,
+    "source": "pop"
+  },
+  {
+    "country": "SYR",
+    "year": 2021,
+    "population": 21628839,
+    "source": "pop"
+  },
+  {
+    "country": "SYR",
+    "year": 2022,
+    "population": 22462173,
+    "source": "pop"
+  },
+  {
+    "country": "SYR",
+    "year": 2023,
+    "population": 23594623,
+    "source": "pop"
+  },
+  {
+    "country": "SYR",
+    "year": 2024,
+    "population": 24672760,
+    "source": "pop"
+  },
+  {
+    "country": "TUR",
+    "year": 2020,
+    "population": 83384680,
+    "source": "pop"
+  },
+  {
+    "country": "TUR",
+    "year": 2021,
+    "population": 84147318,
+    "source": "pop"
+  },
+  {
+    "country": "TUR",
+    "year": 2022,
+    "population": 84979913,
+    "source": "pop"
+  },
+  {
+    "country": "TUR",
+    "year": 2023,
+    "population": 85325965,
+    "source": "pop"
+  },
+  {
+    "country": "TUR",
+    "year": 2024,
+    "population": 85518661,
+    "source": "pop"
+  },
+  {
+    "country": "YEM",
+    "year": 2020,
+    "population": 36134863,
+    "source": "pop"
+  },
+  {
+    "country": "YEM",
+    "year": 2021,
+    "population": 37140230,
+    "source": "pop"
+  },
+  {
+    "country": "YEM",
+    "year": 2022,
+    "population": 38222876,
+    "source": "pop"
+  },
+  {
+    "country": "YEM",
+    "year": 2023,
+    "population": 39390799,
+    "source": "pop"
+  },
+  {
+    "country": "YEM",
+    "year": 2024,
+    "population": 40583164,
+    "source": "pop"
+  }
+]

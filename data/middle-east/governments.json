@@ -1,0 +1,752 @@
+[
+  {
+    "country": "SAU",
+    "year": 2020,
+    "office": "King",
+    "leader": "Salman bin Abdulaziz Al Saud",
+    "bloc": "House of Saud",
+    "note": "The king is head of state. Mohammed bin Salman was crown prince throughout this period.",
+    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2021"
+  },
+  {
+    "country": "SAU",
+    "year": 2021,
+    "office": "King",
+    "leader": "Salman bin Abdulaziz Al Saud",
+    "bloc": "House of Saud",
+    "note": "The king is head of state. Mohammed bin Salman was crown prince throughout this period.",
+    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2022"
+  },
+  {
+    "country": "SAU",
+    "year": 2022,
+    "office": "King",
+    "leader": "Salman bin Abdulaziz Al Saud",
+    "bloc": "House of Saud",
+    "note": "The king is head of state. Mohammed bin Salman was crown prince throughout this period.",
+    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2023"
+  },
+  {
+    "country": "SAU",
+    "year": 2023,
+    "office": "King",
+    "leader": "Salman bin Abdulaziz Al Saud",
+    "bloc": "House of Saud",
+    "note": "The king is head of state. Mohammed bin Salman was crown prince throughout this period.",
+    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2024"
+  },
+  {
+    "country": "SAU",
+    "year": 2024,
+    "office": "King",
+    "leader": "Salman bin Abdulaziz Al Saud",
+    "bloc": "House of Saud",
+    "note": "The king is head of state. Mohammed bin Salman was crown prince throughout this period.",
+    "url": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/saudi-arabia/freedom-world/2025"
+  },
+  {
+    "country": "ARE",
+    "year": 2020,
+    "office": "President",
+    "leader": "Khalifa bin Zayed Al Nahyan",
+    "bloc": "Federal Supreme Council",
+    "note": "The rulers of the seven emirates form the council that elects the president.",
+    "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2021"
+  },
+  {
+    "country": "ARE",
+    "year": 2021,
+    "office": "President",
+    "leader": "Khalifa bin Zayed Al Nahyan",
+    "bloc": "Federal Supreme Council",
+    "note": "The rulers of the seven emirates form the council that elects the president.",
+    "url": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2022"
+  },
+  {
+    "country": "ARE",
+    "year": 2022,
+    "office": "President",
+    "leader": "Mohamed bin Zayed Al Nahyan",
+    "bloc": "Federal Supreme Council",
+    "note": "The council elected the ruler of Abu Dhabi as president in May 2022.",
+    "url": "https://u.ae/en/about-the-uae/the-uae-government/the-federal-supreme-council",
+    "reference": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2023"
+  },
+  {
+    "country": "ARE",
+    "year": 2023,
+    "office": "President",
+    "leader": "Mohamed bin Zayed Al Nahyan",
+    "bloc": "Federal Supreme Council",
+    "note": "The council elected the ruler of Abu Dhabi as president in May 2022.",
+    "url": "https://u.ae/en/about-the-uae/the-uae-government/the-federal-supreme-council",
+    "reference": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2024"
+  },
+  {
+    "country": "ARE",
+    "year": 2024,
+    "office": "President",
+    "leader": "Mohamed bin Zayed Al Nahyan",
+    "bloc": "Federal Supreme Council",
+    "note": "The council elected the ruler of Abu Dhabi as president in May 2022.",
+    "url": "https://u.ae/en/about-the-uae/the-uae-government/the-federal-supreme-council",
+    "reference": "https://freedomhouse.org/country/united-arab-emirates/freedom-world/2025"
+  },
+  {
+    "country": "QAT",
+    "year": 2020,
+    "office": "Emir",
+    "leader": "Tamim bin Hamad Al Thani",
+    "bloc": "House of Al Thani",
+    "note": "The hereditary emir appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/qatar/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/qatar/freedom-world/2021"
+  },
+  {
+    "country": "QAT",
+    "year": 2021,
+    "office": "Emir",
+    "leader": "Tamim bin Hamad Al Thani",
+    "bloc": "House of Al Thani",
+    "note": "The hereditary emir appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/qatar/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/qatar/freedom-world/2022"
+  },
+  {
+    "country": "QAT",
+    "year": 2022,
+    "office": "Emir",
+    "leader": "Tamim bin Hamad Al Thani",
+    "bloc": "House of Al Thani",
+    "note": "The hereditary emir appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/qatar/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/qatar/freedom-world/2023"
+  },
+  {
+    "country": "QAT",
+    "year": 2023,
+    "office": "Emir",
+    "leader": "Tamim bin Hamad Al Thani",
+    "bloc": "House of Al Thani",
+    "note": "The hereditary emir appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/qatar/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/qatar/freedom-world/2024"
+  },
+  {
+    "country": "QAT",
+    "year": 2024,
+    "office": "Emir",
+    "leader": "Tamim bin Hamad Al Thani",
+    "bloc": "House of Al Thani",
+    "note": "The hereditary emir appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/qatar/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/qatar/freedom-world/2025"
+  },
+  {
+    "country": "KWT",
+    "year": 2020,
+    "office": "Emir",
+    "leader": "Nawaf Al Ahmad Al Sabah",
+    "bloc": "House of Al Sabah",
+    "note": "Nawaf succeeded Sabah Al Ahmad in September 2020.",
+    "url": "https://freedomhouse.org/country/kuwait/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/kuwait/freedom-world/2021"
+  },
+  {
+    "country": "KWT",
+    "year": 2021,
+    "office": "Emir",
+    "leader": "Nawaf Al Ahmad Al Sabah",
+    "bloc": "House of Al Sabah",
+    "note": "Nawaf succeeded Sabah Al Ahmad in September 2020.",
+    "url": "https://freedomhouse.org/country/kuwait/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/kuwait/freedom-world/2022"
+  },
+  {
+    "country": "KWT",
+    "year": 2022,
+    "office": "Emir",
+    "leader": "Nawaf Al Ahmad Al Sabah",
+    "bloc": "House of Al Sabah",
+    "note": "Nawaf succeeded Sabah Al Ahmad in September 2020.",
+    "url": "https://freedomhouse.org/country/kuwait/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/kuwait/freedom-world/2023"
+  },
+  {
+    "country": "KWT",
+    "year": 2023,
+    "office": "Emir",
+    "leader": "Mishal Al Ahmad Al Sabah",
+    "bloc": "House of Al Sabah",
+    "note": "Mishal succeeded Nawaf in December 2023.",
+    "url": "https://freedomhouse.org/country/kuwait/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/kuwait/freedom-world/2024"
+  },
+  {
+    "country": "KWT",
+    "year": 2024,
+    "office": "Emir",
+    "leader": "Mishal Al Ahmad Al Sabah",
+    "bloc": "House of Al Sabah",
+    "note": "Mishal succeeded Nawaf in December 2023.",
+    "url": "https://freedomhouse.org/country/kuwait/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/kuwait/freedom-world/2025"
+  },
+  {
+    "country": "BHR",
+    "year": 2020,
+    "office": "King",
+    "leader": "Hamad bin Isa Al Khalifa",
+    "bloc": "House of Al Khalifa",
+    "note": "The king is head of state. The crown prince became prime minister in November 2020.",
+    "url": "https://freedomhouse.org/country/bahrain/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/bahrain/freedom-world/2021"
+  },
+  {
+    "country": "BHR",
+    "year": 2021,
+    "office": "King",
+    "leader": "Hamad bin Isa Al Khalifa",
+    "bloc": "House of Al Khalifa",
+    "note": "The king is head of state. The crown prince became prime minister in November 2020.",
+    "url": "https://freedomhouse.org/country/bahrain/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/bahrain/freedom-world/2022"
+  },
+  {
+    "country": "BHR",
+    "year": 2022,
+    "office": "King",
+    "leader": "Hamad bin Isa Al Khalifa",
+    "bloc": "House of Al Khalifa",
+    "note": "The king is head of state. The crown prince became prime minister in November 2020.",
+    "url": "https://freedomhouse.org/country/bahrain/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/bahrain/freedom-world/2023"
+  },
+  {
+    "country": "BHR",
+    "year": 2023,
+    "office": "King",
+    "leader": "Hamad bin Isa Al Khalifa",
+    "bloc": "House of Al Khalifa",
+    "note": "The king is head of state. The crown prince became prime minister in November 2020.",
+    "url": "https://freedomhouse.org/country/bahrain/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/bahrain/freedom-world/2024"
+  },
+  {
+    "country": "BHR",
+    "year": 2024,
+    "office": "King",
+    "leader": "Hamad bin Isa Al Khalifa",
+    "bloc": "House of Al Khalifa",
+    "note": "The king is head of state. The crown prince became prime minister in November 2020.",
+    "url": "https://freedomhouse.org/country/bahrain/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/bahrain/freedom-world/2025"
+  },
+  {
+    "country": "OMN",
+    "year": 2020,
+    "office": "Sultan",
+    "leader": "Haitham bin Tariq",
+    "bloc": "House of Al Said",
+    "note": "Haitham succeeded Sultan Qaboos in January 2020.",
+    "url": "https://freedomhouse.org/country/oman/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/oman/freedom-world/2021"
+  },
+  {
+    "country": "OMN",
+    "year": 2021,
+    "office": "Sultan",
+    "leader": "Haitham bin Tariq",
+    "bloc": "House of Al Said",
+    "note": "Haitham succeeded Sultan Qaboos in January 2020.",
+    "url": "https://freedomhouse.org/country/oman/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/oman/freedom-world/2022"
+  },
+  {
+    "country": "OMN",
+    "year": 2022,
+    "office": "Sultan",
+    "leader": "Haitham bin Tariq",
+    "bloc": "House of Al Said",
+    "note": "Haitham succeeded Sultan Qaboos in January 2020.",
+    "url": "https://freedomhouse.org/country/oman/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/oman/freedom-world/2023"
+  },
+  {
+    "country": "OMN",
+    "year": 2023,
+    "office": "Sultan",
+    "leader": "Haitham bin Tariq",
+    "bloc": "House of Al Said",
+    "note": "Haitham succeeded Sultan Qaboos in January 2020.",
+    "url": "https://freedomhouse.org/country/oman/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/oman/freedom-world/2024"
+  },
+  {
+    "country": "OMN",
+    "year": 2024,
+    "office": "Sultan",
+    "leader": "Haitham bin Tariq",
+    "bloc": "House of Al Said",
+    "note": "Haitham succeeded Sultan Qaboos in January 2020.",
+    "url": "https://freedomhouse.org/country/oman/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/oman/freedom-world/2025"
+  },
+  {
+    "country": "IRQ",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Mustafa al-Kadhimi",
+    "bloc": "Nonpartisan cabinet",
+    "note": "Parliament approved the cabinet in May 2020.",
+    "url": "https://freedomhouse.org/country/iraq/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/iraq/freedom-world/2021"
+  },
+  {
+    "country": "IRQ",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Mustafa al-Kadhimi",
+    "bloc": "Nonpartisan cabinet",
+    "note": "Parliament approved the cabinet in May 2020.",
+    "url": "https://freedomhouse.org/country/iraq/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/iraq/freedom-world/2022"
+  },
+  {
+    "country": "IRQ",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Mohammed Shia al-Sudani",
+    "bloc": "Coordination Framework-backed government",
+    "note": "Parliament approved the new government in October 2022.",
+    "url": "https://iraq.un.org/en/204971-unami-welcomes-confirmation-iraqi-government-reaffirms-readiness-support",
+    "reference": "https://freedomhouse.org/country/iraq/freedom-world/2023"
+  },
+  {
+    "country": "IRQ",
+    "year": 2023,
+    "office": "Prime minister",
+    "leader": "Mohammed Shia al-Sudani",
+    "bloc": "Coordination Framework-backed government",
+    "note": "Parliament approved the new government in October 2022.",
+    "url": "https://iraq.un.org/en/204971-unami-welcomes-confirmation-iraqi-government-reaffirms-readiness-support",
+    "reference": "https://freedomhouse.org/country/iraq/freedom-world/2024"
+  },
+  {
+    "country": "IRQ",
+    "year": 2024,
+    "office": "Prime minister",
+    "leader": "Mohammed Shia al-Sudani",
+    "bloc": "Coordination Framework-backed government",
+    "note": "Parliament approved the new government in October 2022.",
+    "url": "https://iraq.un.org/en/204971-unami-welcomes-confirmation-iraqi-government-reaffirms-readiness-support",
+    "reference": "https://freedomhouse.org/country/iraq/freedom-world/2025"
+  },
+  {
+    "country": "SYR",
+    "year": 2020,
+    "office": "President",
+    "leader": "Bashar al-Assad",
+    "bloc": "Baath Party-led government",
+    "note": "Control of territory was divided during the civil war.",
+    "url": "https://freedomhouse.org/country/syria/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/syria/freedom-world/2021"
+  },
+  {
+    "country": "SYR",
+    "year": 2021,
+    "office": "President",
+    "leader": "Bashar al-Assad",
+    "bloc": "Baath Party-led government",
+    "note": "Control of territory was divided during the civil war.",
+    "url": "https://freedomhouse.org/country/syria/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/syria/freedom-world/2022"
+  },
+  {
+    "country": "SYR",
+    "year": 2022,
+    "office": "President",
+    "leader": "Bashar al-Assad",
+    "bloc": "Baath Party-led government",
+    "note": "Control of territory was divided during the civil war.",
+    "url": "https://freedomhouse.org/country/syria/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/syria/freedom-world/2023"
+  },
+  {
+    "country": "SYR",
+    "year": 2023,
+    "office": "President",
+    "leader": "Bashar al-Assad",
+    "bloc": "Baath Party-led government",
+    "note": "Control of territory was divided during the civil war.",
+    "url": "https://freedomhouse.org/country/syria/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/syria/freedom-world/2024"
+  },
+  {
+    "country": "SYR",
+    "year": 2024,
+    "office": "Caretaker prime minister",
+    "leader": "Mohammed al-Bashir",
+    "bloc": "Interim administration in Damascus",
+    "note": "Following the fall of Assad in December, Ahmed al-Sharaa led the new administration and al-Bashir headed its caretaker cabinet.",
+    "url": "https://www.un.org/sg/en/content/notes-correspondents/2024-12-16/statement-attributable-the-office-of-the-special-envoy-for-syria-scroll-down-for-arabic-version",
+    "reference": "https://freedomhouse.org/country/syria/freedom-world/2025"
+  },
+  {
+    "country": "LBN",
+    "year": 2020,
+    "office": "Caretaker prime minister",
+    "leader": "Hassan Diab",
+    "bloc": "Caretaker cabinet",
+    "note": "Diab resigned in August and continued in a caretaker capacity.",
+    "url": "https://freedomhouse.org/country/lebanon/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/lebanon/freedom-world/2021"
+  },
+  {
+    "country": "LBN",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Najib Mikati",
+    "bloc": "Coalition cabinet",
+    "note": "Mikati formed a new government in September.",
+    "url": "https://freedomhouse.org/country/lebanon/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/lebanon/freedom-world/2022"
+  },
+  {
+    "country": "LBN",
+    "year": 2022,
+    "office": "Caretaker prime minister",
+    "leader": "Najib Mikati",
+    "bloc": "Caretaker cabinet",
+    "note": "The cabinet continued in a caretaker capacity following the 2022 election.",
+    "url": "https://freedomhouse.org/country/lebanon/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/lebanon/freedom-world/2023"
+  },
+  {
+    "country": "LBN",
+    "year": 2023,
+    "office": "Caretaker prime minister",
+    "leader": "Najib Mikati",
+    "bloc": "Caretaker cabinet",
+    "note": "The cabinet continued in a caretaker capacity following the 2022 election.",
+    "url": "https://freedomhouse.org/country/lebanon/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/lebanon/freedom-world/2024"
+  },
+  {
+    "country": "LBN",
+    "year": 2024,
+    "office": "Caretaker prime minister",
+    "leader": "Najib Mikati",
+    "bloc": "Caretaker cabinet",
+    "note": "The cabinet continued in a caretaker capacity following the 2022 election.",
+    "url": "https://freedomhouse.org/country/lebanon/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/lebanon/freedom-world/2025"
+  },
+  {
+    "country": "JOR",
+    "year": 2020,
+    "office": "King",
+    "leader": "Abdullah II",
+    "bloc": "Hashemite monarchy",
+    "note": "The king appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/jordan/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/jordan/freedom-world/2021"
+  },
+  {
+    "country": "JOR",
+    "year": 2021,
+    "office": "King",
+    "leader": "Abdullah II",
+    "bloc": "Hashemite monarchy",
+    "note": "The king appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/jordan/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/jordan/freedom-world/2022"
+  },
+  {
+    "country": "JOR",
+    "year": 2022,
+    "office": "King",
+    "leader": "Abdullah II",
+    "bloc": "Hashemite monarchy",
+    "note": "The king appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/jordan/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/jordan/freedom-world/2023"
+  },
+  {
+    "country": "JOR",
+    "year": 2023,
+    "office": "King",
+    "leader": "Abdullah II",
+    "bloc": "Hashemite monarchy",
+    "note": "The king appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/jordan/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/jordan/freedom-world/2024"
+  },
+  {
+    "country": "JOR",
+    "year": 2024,
+    "office": "King",
+    "leader": "Abdullah II",
+    "bloc": "Hashemite monarchy",
+    "note": "The king appoints the prime minister.",
+    "url": "https://freedomhouse.org/country/jordan/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/jordan/freedom-world/2025"
+  },
+  {
+    "country": "PSE",
+    "year": 2020,
+    "office": "Palestinian Authority president",
+    "leader": "Mahmoud Abbas",
+    "bloc": "Fatah-led Palestinian Authority",
+    "note": "This profile covers the Palestinian Authority in the West Bank. Gaza had separate governing arrangements. The economic series covers the West Bank and Gaza.",
+    "url": "https://freedomhouse.org/country/west-bank/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/west-bank/freedom-world/2021"
+  },
+  {
+    "country": "PSE",
+    "year": 2021,
+    "office": "Palestinian Authority president",
+    "leader": "Mahmoud Abbas",
+    "bloc": "Fatah-led Palestinian Authority",
+    "note": "This profile covers the Palestinian Authority in the West Bank. Gaza had separate governing arrangements. The economic series covers the West Bank and Gaza.",
+    "url": "https://freedomhouse.org/country/west-bank/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/west-bank/freedom-world/2022"
+  },
+  {
+    "country": "PSE",
+    "year": 2022,
+    "office": "Palestinian Authority president",
+    "leader": "Mahmoud Abbas",
+    "bloc": "Fatah-led Palestinian Authority",
+    "note": "This profile covers the Palestinian Authority in the West Bank. Gaza had separate governing arrangements. The economic series covers the West Bank and Gaza.",
+    "url": "https://freedomhouse.org/country/west-bank/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/west-bank/freedom-world/2023"
+  },
+  {
+    "country": "PSE",
+    "year": 2023,
+    "office": "Palestinian Authority president",
+    "leader": "Mahmoud Abbas",
+    "bloc": "Fatah-led Palestinian Authority",
+    "note": "This profile covers the Palestinian Authority in the West Bank. Gaza had separate governing arrangements. The economic series covers the West Bank and Gaza.",
+    "url": "https://freedomhouse.org/country/west-bank/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/west-bank/freedom-world/2024"
+  },
+  {
+    "country": "PSE",
+    "year": 2024,
+    "office": "Palestinian Authority president",
+    "leader": "Mahmoud Abbas",
+    "bloc": "Fatah-led Palestinian Authority",
+    "note": "This profile covers the Palestinian Authority in the West Bank. Gaza had separate governing arrangements. The economic series covers the West Bank and Gaza.",
+    "url": "https://freedomhouse.org/country/west-bank/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/west-bank/freedom-world/2025"
+  },
+  {
+    "country": "ISR",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Benjamin Netanyahu",
+    "bloc": "Likud and Blue and White",
+    "note": "A power-sharing government took office in May.",
+    "url": "https://freedomhouse.org/country/israel/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/israel/freedom-world/2021"
+  },
+  {
+    "country": "ISR",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Naftali Bennett",
+    "bloc": "Yamina-led coalition with Yesh Atid",
+    "note": "The coalition agreed on a rotation of the premiership.",
+    "url": "https://freedomhouse.org/country/israel/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/israel/freedom-world/2022"
+  },
+  {
+    "country": "ISR",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Benjamin Netanyahu",
+    "bloc": "Likud-led coalition",
+    "note": "Netanyahu returned to office on 29 December 2022.",
+    "url": "https://freedomhouse.org/country/israel/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/israel/freedom-world/2023"
+  },
+  {
+    "country": "ISR",
+    "year": 2023,
+    "office": "Prime minister",
+    "leader": "Benjamin Netanyahu",
+    "bloc": "Likud-led coalition",
+    "note": "Netanyahu returned to office on 29 December 2022.",
+    "url": "https://freedomhouse.org/country/israel/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/israel/freedom-world/2024"
+  },
+  {
+    "country": "ISR",
+    "year": 2024,
+    "office": "Prime minister",
+    "leader": "Benjamin Netanyahu",
+    "bloc": "Likud-led coalition",
+    "note": "Netanyahu returned to office on 29 December 2022.",
+    "url": "https://freedomhouse.org/country/israel/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/israel/freedom-world/2025"
+  },
+  {
+    "country": "YEM",
+    "year": 2020,
+    "office": "President · recognized government",
+    "leader": "Abdrabbuh Mansur Hadi",
+    "bloc": "Internationally recognized government",
+    "note": "Authority was divided. The Houthi movement controlled Sana’a.",
+    "url": "https://freedomhouse.org/country/yemen/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/yemen/freedom-world/2021"
+  },
+  {
+    "country": "YEM",
+    "year": 2021,
+    "office": "President · recognized government",
+    "leader": "Abdrabbuh Mansur Hadi",
+    "bloc": "Internationally recognized government",
+    "note": "Authority was divided. The Houthi movement controlled Sana’a.",
+    "url": "https://freedomhouse.org/country/yemen/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/yemen/freedom-world/2022"
+  },
+  {
+    "country": "YEM",
+    "year": 2022,
+    "office": "Presidential Leadership Council chair",
+    "leader": "Rashad al-Alimi",
+    "bloc": "Presidential Leadership Council",
+    "note": "Hadi transferred authority to the council in April 2022. Houthi authorities retained control of Sana’a.",
+    "url": "https://freedomhouse.org/country/yemen/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/yemen/freedom-world/2023"
+  },
+  {
+    "country": "YEM",
+    "year": 2023,
+    "office": "Presidential Leadership Council chair",
+    "leader": "Rashad al-Alimi",
+    "bloc": "Presidential Leadership Council",
+    "note": "Hadi transferred authority to the council in April 2022. Houthi authorities retained control of Sana’a.",
+    "url": "https://freedomhouse.org/country/yemen/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/yemen/freedom-world/2024"
+  },
+  {
+    "country": "YEM",
+    "year": 2024,
+    "office": "Presidential Leadership Council chair",
+    "leader": "Rashad al-Alimi",
+    "bloc": "Presidential Leadership Council",
+    "note": "Hadi transferred authority to the council in April 2022. Houthi authorities retained control of Sana’a.",
+    "url": "https://freedomhouse.org/country/yemen/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/yemen/freedom-world/2025"
+  },
+  {
+    "country": "TUR",
+    "year": 2020,
+    "office": "President",
+    "leader": "Recep Tayyip Erdoğan",
+    "bloc": "Justice and Development Party (AK Party)",
+    "note": "The president leads the executive under the presidential system.",
+    "url": "https://freedomhouse.org/country/turkey/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/turkey/freedom-world/2021"
+  },
+  {
+    "country": "TUR",
+    "year": 2021,
+    "office": "President",
+    "leader": "Recep Tayyip Erdoğan",
+    "bloc": "Justice and Development Party (AK Party)",
+    "note": "The president leads the executive under the presidential system.",
+    "url": "https://freedomhouse.org/country/turkey/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/turkey/freedom-world/2022"
+  },
+  {
+    "country": "TUR",
+    "year": 2022,
+    "office": "President",
+    "leader": "Recep Tayyip Erdoğan",
+    "bloc": "Justice and Development Party (AK Party)",
+    "note": "The president leads the executive under the presidential system.",
+    "url": "https://freedomhouse.org/country/turkey/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/turkey/freedom-world/2023"
+  },
+  {
+    "country": "TUR",
+    "year": 2023,
+    "office": "President",
+    "leader": "Recep Tayyip Erdoğan",
+    "bloc": "Justice and Development Party (AK Party)",
+    "note": "The president leads the executive under the presidential system.",
+    "url": "https://freedomhouse.org/country/turkey/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/turkey/freedom-world/2024"
+  },
+  {
+    "country": "TUR",
+    "year": 2024,
+    "office": "President",
+    "leader": "Recep Tayyip Erdoğan",
+    "bloc": "Justice and Development Party (AK Party)",
+    "note": "The president leads the executive under the presidential system.",
+    "url": "https://freedomhouse.org/country/turkey/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/turkey/freedom-world/2025"
+  },
+  {
+    "country": "EGY",
+    "year": 2020,
+    "office": "President",
+    "leader": "Abdel Fattah el-Sisi",
+    "bloc": "Presidential administration",
+    "note": "This label describes the executive and does not imply formal party membership.",
+    "url": "https://freedomhouse.org/country/egypt/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/egypt/freedom-world/2021"
+  },
+  {
+    "country": "EGY",
+    "year": 2021,
+    "office": "President",
+    "leader": "Abdel Fattah el-Sisi",
+    "bloc": "Presidential administration",
+    "note": "This label describes the executive and does not imply formal party membership.",
+    "url": "https://freedomhouse.org/country/egypt/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/egypt/freedom-world/2022"
+  },
+  {
+    "country": "EGY",
+    "year": 2022,
+    "office": "President",
+    "leader": "Abdel Fattah el-Sisi",
+    "bloc": "Presidential administration",
+    "note": "This label describes the executive and does not imply formal party membership.",
+    "url": "https://freedomhouse.org/country/egypt/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/egypt/freedom-world/2023"
+  },
+  {
+    "country": "EGY",
+    "year": 2023,
+    "office": "President",
+    "leader": "Abdel Fattah el-Sisi",
+    "bloc": "Presidential administration",
+    "note": "This label describes the executive and does not imply formal party membership.",
+    "url": "https://freedomhouse.org/country/egypt/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/egypt/freedom-world/2024"
+  },
+  {
+    "country": "EGY",
+    "year": 2024,
+    "office": "President",
+    "leader": "Abdel Fattah el-Sisi",
+    "bloc": "Presidential administration",
+    "note": "This label describes the executive and does not imply formal party membership.",
+    "url": "https://freedomhouse.org/country/egypt/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/egypt/freedom-world/2025"
+  }
+]

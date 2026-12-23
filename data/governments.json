@@ -1,0 +1,602 @@
+[
+  {
+    "country": "PAK",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Imran Khan",
+    "bloc": "Pakistan Tehreek-e-Insaf (PTI) coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/pakistan/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/pakistan/freedom-world/2021"
+  },
+  {
+    "country": "PAK",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Imran Khan",
+    "bloc": "Pakistan Tehreek-e-Insaf (PTI) coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/pakistan/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/pakistan/freedom-world/2022"
+  },
+  {
+    "country": "PAK",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Shehbaz Sharif",
+    "bloc": "Pakistan Muslim League–Nawaz (PML-N) coalition",
+    "note": "Parliament elected Sharif following the April no-confidence vote.",
+    "url": "https://freedomhouse.org/country/pakistan/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/pakistan/freedom-world/2023"
+  },
+  {
+    "country": "PAK",
+    "year": 2023,
+    "office": "Caretaker prime minister",
+    "leader": "Anwaar-ul-Haq Kakar",
+    "bloc": "Caretaker administration",
+    "note": "A caretaker cabinet took office in August ahead of the general election.",
+    "url": "https://freedomhouse.org/country/pakistan/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/pakistan/freedom-world/2024"
+  },
+  {
+    "country": "PAK",
+    "year": 2024,
+    "office": "Prime minister",
+    "leader": "Shehbaz Sharif",
+    "bloc": "PML-N-led coalition",
+    "note": "The Pakistan Peoples Party supported government formation after the February election.",
+    "url": "https://freedomhouse.org/country/pakistan/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/pakistan/freedom-world/2025"
+  },
+  {
+    "country": "IND",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Narendra Modi",
+    "bloc": "Bharatiya Janata Party (BJP) • National Democratic Alliance",
+    "note": "The BJP leads the National Democratic Alliance.",
+    "url": "https://freedomhouse.org/country/india/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/india/freedom-world/2021"
+  },
+  {
+    "country": "IND",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Narendra Modi",
+    "bloc": "Bharatiya Janata Party (BJP) • National Democratic Alliance",
+    "note": "The BJP leads the National Democratic Alliance.",
+    "url": "https://freedomhouse.org/country/india/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/india/freedom-world/2022"
+  },
+  {
+    "country": "IND",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Narendra Modi",
+    "bloc": "Bharatiya Janata Party (BJP) • National Democratic Alliance",
+    "note": "The BJP leads the National Democratic Alliance.",
+    "url": "https://freedomhouse.org/country/india/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/india/freedom-world/2023"
+  },
+  {
+    "country": "IND",
+    "year": 2023,
+    "office": "Prime minister",
+    "leader": "Narendra Modi",
+    "bloc": "Bharatiya Janata Party (BJP) • National Democratic Alliance",
+    "note": "The BJP leads the National Democratic Alliance.",
+    "url": "https://freedomhouse.org/country/india/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/india/freedom-world/2024"
+  },
+  {
+    "country": "IND",
+    "year": 2024,
+    "office": "Prime minister",
+    "leader": "Narendra Modi",
+    "bloc": "Bharatiya Janata Party (BJP) • National Democratic Alliance",
+    "note": "The BJP leads the National Democratic Alliance.",
+    "url": "https://freedomhouse.org/country/india/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/india/freedom-world/2025"
+  },
+  {
+    "country": "CHN",
+    "year": 2020,
+    "office": "Party general secretary",
+    "leader": "Xi Jinping",
+    "bloc": "Chinese Communist Party",
+    "note": "Xi also served as state president.",
+    "url": "https://freedomhouse.org/country/china/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/china/freedom-world/2021"
+  },
+  {
+    "country": "CHN",
+    "year": 2021,
+    "office": "Party general secretary",
+    "leader": "Xi Jinping",
+    "bloc": "Chinese Communist Party",
+    "note": "Xi also served as state president.",
+    "url": "https://freedomhouse.org/country/china/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/china/freedom-world/2022"
+  },
+  {
+    "country": "CHN",
+    "year": 2022,
+    "office": "Party general secretary",
+    "leader": "Xi Jinping",
+    "bloc": "Chinese Communist Party",
+    "note": "Xi also served as state president.",
+    "url": "https://freedomhouse.org/country/china/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/china/freedom-world/2023"
+  },
+  {
+    "country": "CHN",
+    "year": 2023,
+    "office": "Party general secretary",
+    "leader": "Xi Jinping",
+    "bloc": "Chinese Communist Party",
+    "note": "Xi also served as state president.",
+    "url": "https://freedomhouse.org/country/china/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/china/freedom-world/2024"
+  },
+  {
+    "country": "CHN",
+    "year": 2024,
+    "office": "Party general secretary",
+    "leader": "Xi Jinping",
+    "bloc": "Chinese Communist Party",
+    "note": "Xi also served as state president.",
+    "url": "https://freedomhouse.org/country/china/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/china/freedom-world/2025"
+  },
+  {
+    "country": "KAZ",
+    "year": 2020,
+    "office": "President",
+    "leader": "Kassym-Jomart Tokayev",
+    "bloc": "Nur Otan",
+    "note": "The party shown held the parliamentary majority.",
+    "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/kazakhstan/freedom-world/2021"
+  },
+  {
+    "country": "KAZ",
+    "year": 2021,
+    "office": "President",
+    "leader": "Kassym-Jomart Tokayev",
+    "bloc": "Nur Otan",
+    "note": "The party shown held the parliamentary majority.",
+    "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/kazakhstan/freedom-world/2022"
+  },
+  {
+    "country": "KAZ",
+    "year": 2022,
+    "office": "President",
+    "leader": "Kassym-Jomart Tokayev",
+    "bloc": "Amanat • parliamentary majority",
+    "note": "Nur Otan became Amanat in 2022. The label identifies the parliamentary majority, separate from the presidency.",
+    "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/kazakhstan/freedom-world/2023"
+  },
+  {
+    "country": "KAZ",
+    "year": 2023,
+    "office": "President",
+    "leader": "Kassym-Jomart Tokayev",
+    "bloc": "Amanat • parliamentary majority",
+    "note": "Nur Otan became Amanat in 2022. The label identifies the parliamentary majority, separate from the presidency.",
+    "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/kazakhstan/freedom-world/2024"
+  },
+  {
+    "country": "KAZ",
+    "year": 2024,
+    "office": "President",
+    "leader": "Kassym-Jomart Tokayev",
+    "bloc": "Amanat • parliamentary majority",
+    "note": "Nur Otan became Amanat in 2022. The label identifies the parliamentary majority, separate from the presidency.",
+    "url": "https://freedomhouse.org/country/kazakhstan/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/kazakhstan/freedom-world/2025"
+  },
+  {
+    "country": "IRN",
+    "year": 2020,
+    "office": "President",
+    "leader": "Hassan Rouhani",
+    "bloc": "Moderate administration",
+    "note": "Ali Khamenei held the office of supreme leader. The political label describes the presidential camp.",
+    "url": "https://freedomhouse.org/country/iran/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/iran/freedom-world/2021"
+  },
+  {
+    "country": "IRN",
+    "year": 2021,
+    "office": "President",
+    "leader": "Ebrahim Raisi",
+    "bloc": "Conservative administration",
+    "note": "Ali Khamenei held the office of supreme leader. The political label describes the presidential camp.",
+    "url": "https://freedomhouse.org/country/iran/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/iran/freedom-world/2022"
+  },
+  {
+    "country": "IRN",
+    "year": 2022,
+    "office": "President",
+    "leader": "Ebrahim Raisi",
+    "bloc": "Conservative administration",
+    "note": "Ali Khamenei held the office of supreme leader. The political label describes the presidential camp.",
+    "url": "https://freedomhouse.org/country/iran/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/iran/freedom-world/2023"
+  },
+  {
+    "country": "IRN",
+    "year": 2023,
+    "office": "President",
+    "leader": "Ebrahim Raisi",
+    "bloc": "Conservative administration",
+    "note": "Ali Khamenei held the office of supreme leader. The political label describes the presidential camp.",
+    "url": "https://freedomhouse.org/country/iran/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/iran/freedom-world/2024"
+  },
+  {
+    "country": "IRN",
+    "year": 2024,
+    "office": "President",
+    "leader": "Masoud Pezeshkian",
+    "bloc": "Reformist-backed administration",
+    "note": "Ali Khamenei held the office of supreme leader. The political label describes the presidential camp.",
+    "url": "https://freedomhouse.org/country/iran/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/iran/freedom-world/2025"
+  },
+  {
+    "country": "JPN",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Yoshihide Suga",
+    "bloc": "Liberal Democratic Party and Komeito coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/japan/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/japan/freedom-world/2021"
+  },
+  {
+    "country": "JPN",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Fumio Kishida",
+    "bloc": "Liberal Democratic Party and Komeito coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/japan/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/japan/freedom-world/2022"
+  },
+  {
+    "country": "JPN",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Fumio Kishida",
+    "bloc": "Liberal Democratic Party and Komeito coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/japan/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/japan/freedom-world/2023"
+  },
+  {
+    "country": "JPN",
+    "year": 2023,
+    "office": "Prime minister",
+    "leader": "Fumio Kishida",
+    "bloc": "Liberal Democratic Party and Komeito coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/japan/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/japan/freedom-world/2024"
+  },
+  {
+    "country": "JPN",
+    "year": 2024,
+    "office": "Prime minister",
+    "leader": "Shigeru Ishiba",
+    "bloc": "Liberal Democratic Party and Komeito coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/japan/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/japan/freedom-world/2025"
+  },
+  {
+    "country": "KOR",
+    "year": 2020,
+    "office": "President",
+    "leader": "Moon Jae-in",
+    "bloc": "Democratic Party",
+    "note": "",
+    "url": "https://freedomhouse.org/country/south-korea/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/south-korea/freedom-world/2021"
+  },
+  {
+    "country": "KOR",
+    "year": 2021,
+    "office": "President",
+    "leader": "Moon Jae-in",
+    "bloc": "Democratic Party",
+    "note": "",
+    "url": "https://freedomhouse.org/country/south-korea/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/south-korea/freedom-world/2022"
+  },
+  {
+    "country": "KOR",
+    "year": 2022,
+    "office": "President",
+    "leader": "Yoon Suk Yeol",
+    "bloc": "People Power Party",
+    "note": "",
+    "url": "https://freedomhouse.org/country/south-korea/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/south-korea/freedom-world/2023"
+  },
+  {
+    "country": "KOR",
+    "year": 2023,
+    "office": "President",
+    "leader": "Yoon Suk Yeol",
+    "bloc": "People Power Party",
+    "note": "",
+    "url": "https://freedomhouse.org/country/south-korea/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/south-korea/freedom-world/2024"
+  },
+  {
+    "country": "KOR",
+    "year": 2024,
+    "office": "Acting president",
+    "leader": "Choi Sang-mok",
+    "bloc": "People Power Party administration",
+    "note": "Yoon Suk Yeol was suspended in December. Choi assumed acting duties after Han Duck-soo was also suspended.",
+    "url": "https://apnews.com/article/6b8360b2cf4faeaed3ddd0a0bf97da2e",
+    "reference": "https://freedomhouse.org/country/south-korea/freedom-world/2025"
+  },
+  {
+    "country": "BGD",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Sheikh Hasina",
+    "bloc": "Awami League",
+    "note": "",
+    "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/bangladesh/freedom-world/2021"
+  },
+  {
+    "country": "BGD",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Sheikh Hasina",
+    "bloc": "Awami League",
+    "note": "",
+    "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/bangladesh/freedom-world/2022"
+  },
+  {
+    "country": "BGD",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Sheikh Hasina",
+    "bloc": "Awami League",
+    "note": "",
+    "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/bangladesh/freedom-world/2023"
+  },
+  {
+    "country": "BGD",
+    "year": 2023,
+    "office": "Prime minister",
+    "leader": "Sheikh Hasina",
+    "bloc": "Awami League",
+    "note": "",
+    "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/bangladesh/freedom-world/2024"
+  },
+  {
+    "country": "BGD",
+    "year": 2024,
+    "office": "Chief adviser",
+    "leader": "Muhammad Yunus",
+    "bloc": "Interim government",
+    "note": "The interim administration took office in August after Sheikh Hasina resigned.",
+    "url": "https://freedomhouse.org/country/bangladesh/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/bangladesh/freedom-world/2025"
+  },
+  {
+    "country": "THA",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Prayut Chan-o-cha",
+    "bloc": "Palang Pracharath-led coalition",
+    "note": "This is the governing coalition, separate from personal party affiliation.",
+    "url": "https://freedomhouse.org/country/thailand/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/thailand/freedom-world/2021"
+  },
+  {
+    "country": "THA",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Prayut Chan-o-cha",
+    "bloc": "Palang Pracharath-led coalition",
+    "note": "This is the governing coalition, separate from personal party affiliation.",
+    "url": "https://freedomhouse.org/country/thailand/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/thailand/freedom-world/2022"
+  },
+  {
+    "country": "THA",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Prayut Chan-o-cha",
+    "bloc": "Palang Pracharath-led coalition",
+    "note": "This is the governing coalition, separate from personal party affiliation.",
+    "url": "https://freedomhouse.org/country/thailand/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/thailand/freedom-world/2023"
+  },
+  {
+    "country": "THA",
+    "year": 2023,
+    "office": "Prime minister",
+    "leader": "Srettha Thavisin",
+    "bloc": "Pheu Thai-led coalition",
+    "note": "",
+    "url": "https://freedomhouse.org/country/thailand/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/thailand/freedom-world/2024"
+  },
+  {
+    "country": "THA",
+    "year": 2024,
+    "office": "Prime minister",
+    "leader": "Paetongtarn Shinawatra",
+    "bloc": "Pheu Thai-led coalition",
+    "note": "Parliament elected Paetongtarn in August after a court removed Srettha Thavisin.",
+    "url": "https://freedomhouse.org/country/thailand/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/thailand/freedom-world/2025"
+  },
+  {
+    "country": "MYS",
+    "year": 2020,
+    "office": "Prime minister",
+    "leader": "Muhyiddin Yassin",
+    "bloc": "Perikatan Nasional-led government",
+    "note": "",
+    "url": "https://freedomhouse.org/country/malaysia/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/malaysia/freedom-world/2021"
+  },
+  {
+    "country": "MYS",
+    "year": 2021,
+    "office": "Prime minister",
+    "leader": "Ismail Sabri Yaakob",
+    "bloc": "UMNO / Barisan Nasional-led government",
+    "note": "",
+    "url": "https://freedomhouse.org/country/malaysia/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/malaysia/freedom-world/2022"
+  },
+  {
+    "country": "MYS",
+    "year": 2022,
+    "office": "Prime minister",
+    "leader": "Anwar Ibrahim",
+    "bloc": "Pakatan Harapan-led unity government",
+    "note": "The unity government also included Barisan Nasional.",
+    "url": "https://freedomhouse.org/country/malaysia/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/malaysia/freedom-world/2023"
+  },
+  {
+    "country": "MYS",
+    "year": 2023,
+    "office": "Prime minister",
+    "leader": "Anwar Ibrahim",
+    "bloc": "Pakatan Harapan-led unity government",
+    "note": "The unity government also included Barisan Nasional.",
+    "url": "https://freedomhouse.org/country/malaysia/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/malaysia/freedom-world/2024"
+  },
+  {
+    "country": "MYS",
+    "year": 2024,
+    "office": "Prime minister",
+    "leader": "Anwar Ibrahim",
+    "bloc": "Pakatan Harapan-led unity government",
+    "note": "The unity government also included Barisan Nasional.",
+    "url": "https://www.bernama.com/en/news.php?id=2373501",
+    "reference": "https://freedomhouse.org/country/malaysia/freedom-world/2025"
+  },
+  {
+    "country": "IDN",
+    "year": 2020,
+    "office": "President",
+    "leader": "Joko Widodo",
+    "bloc": "PDI-P-backed coalition",
+    "note": "The Indonesian Democratic Party of Struggle supported Widodo’s election. His coalition included other parties.",
+    "url": "https://freedomhouse.org/country/indonesia/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/indonesia/freedom-world/2021"
+  },
+  {
+    "country": "IDN",
+    "year": 2021,
+    "office": "President",
+    "leader": "Joko Widodo",
+    "bloc": "PDI-P-backed coalition",
+    "note": "The Indonesian Democratic Party of Struggle supported Widodo’s election. His coalition included other parties.",
+    "url": "https://freedomhouse.org/country/indonesia/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/indonesia/freedom-world/2022"
+  },
+  {
+    "country": "IDN",
+    "year": 2022,
+    "office": "President",
+    "leader": "Joko Widodo",
+    "bloc": "PDI-P-backed coalition",
+    "note": "The Indonesian Democratic Party of Struggle supported Widodo’s election. His coalition included other parties.",
+    "url": "https://freedomhouse.org/country/indonesia/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/indonesia/freedom-world/2023"
+  },
+  {
+    "country": "IDN",
+    "year": 2023,
+    "office": "President",
+    "leader": "Joko Widodo",
+    "bloc": "PDI-P-backed coalition",
+    "note": "The Indonesian Democratic Party of Struggle supported Widodo’s election. His coalition included other parties.",
+    "url": "https://freedomhouse.org/country/indonesia/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/indonesia/freedom-world/2024"
+  },
+  {
+    "country": "IDN",
+    "year": 2024,
+    "office": "President",
+    "leader": "Prabowo Subianto",
+    "bloc": "Gerindra-led coalition",
+    "note": "Prabowo succeeded Joko Widodo in October.",
+    "url": "https://freedomhouse.org/country/indonesia/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/indonesia/freedom-world/2025"
+  },
+  {
+    "country": "VNM",
+    "year": 2020,
+    "office": "Party general secretary",
+    "leader": "Nguyễn Phú Trọng",
+    "bloc": "Communist Party of Vietnam",
+    "note": "",
+    "url": "https://freedomhouse.org/country/vietnam/freedom-world/2021",
+    "reference": "https://freedomhouse.org/country/vietnam/freedom-world/2021"
+  },
+  {
+    "country": "VNM",
+    "year": 2021,
+    "office": "Party general secretary",
+    "leader": "Nguyễn Phú Trọng",
+    "bloc": "Communist Party of Vietnam",
+    "note": "",
+    "url": "https://freedomhouse.org/country/vietnam/freedom-world/2022",
+    "reference": "https://freedomhouse.org/country/vietnam/freedom-world/2022"
+  },
+  {
+    "country": "VNM",
+    "year": 2022,
+    "office": "Party general secretary",
+    "leader": "Nguyễn Phú Trọng",
+    "bloc": "Communist Party of Vietnam",
+    "note": "",
+    "url": "https://freedomhouse.org/country/vietnam/freedom-world/2023",
+    "reference": "https://freedomhouse.org/country/vietnam/freedom-world/2023"
+  },
+  {
+    "country": "VNM",
+    "year": 2023,
+    "office": "Party general secretary",
+    "leader": "Nguyễn Phú Trọng",
+    "bloc": "Communist Party of Vietnam",
+    "note": "",
+    "url": "https://freedomhouse.org/country/vietnam/freedom-world/2024",
+    "reference": "https://freedomhouse.org/country/vietnam/freedom-world/2024"
+  },
+  {
+    "country": "VNM",
+    "year": 2024,
+    "office": "Party general secretary",
+    "leader": "Tô Lâm",
+    "bloc": "Communist Party of Vietnam",
+    "note": "The party chose Tô Lâm in August after Nguyễn Phú Trọng died in July.",
+    "url": "https://freedomhouse.org/country/vietnam/freedom-world/2025",
+    "reference": "https://freedomhouse.org/country/vietnam/freedom-world/2025"
+  }
+]

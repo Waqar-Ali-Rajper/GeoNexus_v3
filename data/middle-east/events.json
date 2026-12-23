@@ -1,0 +1,836 @@
+[
+  {
+    "key": "ucdp13604y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • Islamic State",
+    "detail": "Fighting between Syrian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13604",
+    "ucdp": 13604
+  },
+  {
+    "key": "ucdp13604y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • Islamic State",
+    "detail": "Fighting between Syrian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13604",
+    "ucdp": 13604
+  },
+  {
+    "key": "ucdp13604y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • Islamic State",
+    "detail": "Fighting between Syrian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13604",
+    "ucdp": 13604
+  },
+  {
+    "key": "ucdp13604y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • Islamic State",
+    "detail": "Fighting between Syrian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13604",
+    "ucdp": 13604
+  },
+  {
+    "key": "ucdp13604y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • Islamic State",
+    "detail": "Fighting between Syrian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13604",
+    "ucdp": 13604
+  },
+  {
+    "key": "ucdp13645y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "YEM"
+    ],
+    "title": "Yemen • Islamic State",
+    "detail": "Fighting with Islamic State in Yemen.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13645",
+    "ucdp": 13645
+  },
+  {
+    "key": "ucdp13648y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "EGY"
+    ],
+    "title": "Egypt • Islamic State",
+    "detail": "Egyptian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13648",
+    "ucdp": 13648
+  },
+  {
+    "key": "ucdp13648y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "EGY"
+    ],
+    "title": "Egypt • Islamic State",
+    "detail": "Egyptian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13648",
+    "ucdp": 13648
+  },
+  {
+    "key": "ucdp13648y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "EGY"
+    ],
+    "title": "Egypt • Islamic State",
+    "detail": "Egyptian government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13648",
+    "ucdp": 13648
+  },
+  {
+    "key": "ucdp13809y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • Syrian Democratic Forces",
+    "detail": "Syrian government forces and the Syrian Democratic Forces.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13809",
+    "ucdp": 13809
+  },
+  {
+    "key": "ucdp13809y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • Syrian Democratic Forces",
+    "detail": "Syrian government forces and the Syrian Democratic Forces.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13809",
+    "ucdp": 13809
+  },
+  {
+    "key": "ucdp14609y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN",
+      "ISR"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "UCDP records an interstate conflict between Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN",
+      "ISR"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "UCDP records an interstate conflict between Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN",
+      "ISR"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "UCDP records an interstate conflict between Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN",
+      "ISR"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "UCDP records an interstate conflict between Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN",
+      "ISR"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "UCDP records an interstate conflict between Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp16099y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "YEM"
+    ],
+    "title": "Yemen • Red Sea conflict",
+    "detail": "The United States and United Kingdom are also listed in this conflict. Neither is covered by the atlas.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 16099",
+    "ucdp": 16099
+  },
+  {
+    "key": "ucdp230y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [
+      "YEM"
+    ],
+    "title": "Yemen • conflict over government",
+    "detail": "Conflict over control of the Yemeni government, involving the Houthi movement and forces supporting the internationally recognized authorities.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp230y2021",
+    "year": 2021,
+    "kind": "War",
+    "actors": [
+      "YEM"
+    ],
+    "title": "Yemen • conflict over government",
+    "detail": "Conflict over control of the Yemeni government, involving the Houthi movement and forces supporting the internationally recognized authorities.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp230y2022",
+    "year": 2022,
+    "kind": "War",
+    "actors": [
+      "YEM"
+    ],
+    "title": "Yemen • conflict over government",
+    "detail": "Conflict over control of the Yemeni government, involving the Houthi movement and forces supporting the internationally recognized authorities.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp230y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "YEM"
+    ],
+    "title": "Yemen • conflict over government",
+    "detail": "Conflict over control of the Yemeni government, involving the Houthi movement and forces supporting the internationally recognized authorities.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp230y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "YEM"
+    ],
+    "title": "Yemen • conflict over government",
+    "detail": "Conflict over control of the Yemeni government, involving the Houthi movement and forces supporting the internationally recognized authorities.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp234y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "ISR",
+      "PSE"
+    ],
+    "title": "Israel–Palestine conflict",
+    "detail": "Israeli forces and Palestinian armed groups. The Palestine link indicates the context of the conflict, not participation by the Palestinian Authority. Groups listed for this year: Hamas, PIJ.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 234",
+    "ucdp": 234
+  },
+  {
+    "key": "ucdp234y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "ISR",
+      "PSE"
+    ],
+    "title": "Israel–Palestine conflict",
+    "detail": "Israeli forces and Palestinian armed groups. The Palestine link indicates the context of the conflict, not participation by the Palestinian Authority. Groups listed for this year: Fatah, PIJ.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 234",
+    "ucdp": 234
+  },
+  {
+    "key": "ucdp234y2023",
+    "year": 2023,
+    "kind": "War",
+    "actors": [
+      "ISR",
+      "PSE"
+    ],
+    "title": "Israel–Palestine conflict",
+    "detail": "Israeli forces and Palestinian armed groups. The Palestine link indicates the context of the conflict, not participation by the Palestinian Authority. Groups listed for this year: Fatah, Hamas, PIJ.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 234",
+    "ucdp": 234
+  },
+  {
+    "key": "ucdp234y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [
+      "ISR",
+      "PSE"
+    ],
+    "title": "Israel–Palestine conflict",
+    "detail": "Israeli forces and Palestinian armed groups. The Palestine link indicates the context of the conflict, not participation by the Palestinian Authority. Groups listed for this year: Fatah, Hamas, PIJ.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 234",
+    "ucdp": 234
+  },
+  {
+    "key": "ucdp259y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRQ"
+    ],
+    "title": "Iraq • Islamic State",
+    "detail": "Iraqi government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 259",
+    "ucdp": 259
+  },
+  {
+    "key": "ucdp259y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRQ"
+    ],
+    "title": "Iraq • Islamic State",
+    "detail": "Iraqi government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 259",
+    "ucdp": 259
+  },
+  {
+    "key": "ucdp259y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRQ"
+    ],
+    "title": "Iraq • Islamic State",
+    "detail": "Iraqi government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 259",
+    "ucdp": 259
+  },
+  {
+    "key": "ucdp259y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRQ"
+    ],
+    "title": "Iraq • Islamic State",
+    "detail": "Iraqi government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 259",
+    "ucdp": 259
+  },
+  {
+    "key": "ucdp259y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRQ"
+    ],
+    "title": "Iraq • Islamic State",
+    "detail": "Iraqi government forces and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 259",
+    "ucdp": 259
+  },
+  {
+    "key": "ucdp299y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • conflict over government",
+    "detail": "Fighting between the Syrian government and insurgent groups.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp299y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • conflict over government",
+    "detail": "Fighting between the Syrian government and insurgent groups.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp299y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • conflict over government",
+    "detail": "Fighting between the Syrian government and insurgent groups.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp299y2023",
+    "year": 2023,
+    "kind": "War",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • conflict over government",
+    "detail": "Fighting between the Syrian government and insurgent groups.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp299y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [
+      "SYR"
+    ],
+    "title": "Syria • conflict over government",
+    "detail": "Fighting between the Syrian government and insurgent groups.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp354y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "TUR"
+    ],
+    "title": "Türkiye • conflict with the PKK",
+    "detail": "Turkish government forces and the Kurdistan Workers’ Party (PKK).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 354",
+    "ucdp": 354
+  },
+  {
+    "key": "ucdp354y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "TUR"
+    ],
+    "title": "Türkiye • conflict with the PKK",
+    "detail": "Turkish government forces and the Kurdistan Workers’ Party (PKK).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 354",
+    "ucdp": 354
+  },
+  {
+    "key": "ucdp354y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "TUR"
+    ],
+    "title": "Türkiye • conflict with the PKK",
+    "detail": "Turkish government forces and the Kurdistan Workers’ Party (PKK).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 354",
+    "ucdp": 354
+  },
+  {
+    "key": "ucdp354y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "TUR"
+    ],
+    "title": "Türkiye • conflict with the PKK",
+    "detail": "Turkish government forces and the Kurdistan Workers’ Party (PKK).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 354",
+    "ucdp": 354
+  },
+  {
+    "key": "ucdp354y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "TUR"
+    ],
+    "title": "Türkiye • conflict with the PKK",
+    "detail": "Turkish government forces and the Kurdistan Workers’ Party (PKK).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 354",
+    "ucdp": 354
+  },
+  {
+    "key": "ucdp426y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "ISR",
+      "LBN"
+    ],
+    "title": "Israel and Hezbollah • southern Lebanon",
+    "detail": "The Lebanon link identifies the setting. The opposing armed group is Hezbollah, not the Lebanese government.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 426",
+    "ucdp": 426
+  },
+  {
+    "key": "ucdp426y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [
+      "ISR",
+      "LBN"
+    ],
+    "title": "Israel and Hezbollah • southern Lebanon",
+    "detail": "The Lebanon link identifies the setting. The opposing armed group is Hezbollah, not the Lebanese government.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 426",
+    "ucdp": 426
+  },
+  {
+    "key": "meUAE",
+    "year": 2020,
+    "kind": "Agreement",
+    "actors": [
+      "ISR",
+      "ARE"
+    ],
+    "title": "UAE–Israel normalization treaty",
+    "detail": "The countries signed a treaty establishing diplomatic relations in Washington on 15 September.",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002805a7d1f",
+    "source": "UN Treaty Collection · 56565",
+    "ucdp": null
+  },
+  {
+    "key": "meBHR",
+    "year": 2020,
+    "kind": "Agreement",
+    "actors": [
+      "ISR",
+      "BHR"
+    ],
+    "title": "Bahrain–Israel declaration",
+    "detail": "Bahrain and Israel signed a declaration on diplomatic relations in Washington on 15 September.",
+    "url": "https://2021-2025.state.gov/wp-content/uploads/2020/09/Bahrain_Israel-Agreement-signed-FINAL-15-Sept-2020-508.pdf",
+    "source": "US State Department · Declaration",
+    "ucdp": null
+  },
+  {
+    "key": "meUla",
+    "year": 2021,
+    "kind": "Agreement",
+    "actors": [
+      "BHR",
+      "EGY",
+      "KWT",
+      "OMN",
+      "QAT",
+      "SAU",
+      "ARE"
+    ],
+    "title": "Al-Ula Declaration",
+    "detail": "Egypt and all six GCC countries signed the declaration on 5 January at Al-Ula in Saudi Arabia.",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=08000002805b2870",
+    "source": "UN Treaty Collection · 56786",
+    "ucdp": null
+  },
+  {
+    "key": "meBaghdad",
+    "year": 2021,
+    "kind": "Diplomacy",
+    "actors": [
+      "IRQ",
+      "JOR",
+      "EGY"
+    ],
+    "title": "Baghdad summit follow-up",
+    "detail": "In September, the foreign ministers reviewed joint projects following the June summit in Baghdad.",
+    "url": "https://mfa.gov.jo/news/4124",
+    "source": "Jordan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "meCepa",
+    "year": 2022,
+    "kind": "Agreement",
+    "actors": [
+      "ARE",
+      "IND"
+    ],
+    "title": "India–UAE trade agreement",
+    "detail": "The Comprehensive Economic Partnership Agreement entered into force on 1 May.",
+    "url": "https://www.moet.gov.ae/en/cepa_india",
+    "source": "UAE · Ministry of Economy",
+    "ucdp": null
+  },
+  {
+    "key": "meTruce",
+    "year": 2022,
+    "kind": "Diplomacy",
+    "actors": [
+      "YEM"
+    ],
+    "title": "UN-mediated truce in Yemen",
+    "detail": "A nationwide truce began in April and was extended twice.",
+    "url": "https://www.un.org/sg/en/content/sg/statements/2022-09-30/statement-the-secretary-general-the-nationwide-truce-yemen",
+    "source": "UN Secretary-General",
+    "ucdp": null
+  },
+  {
+    "key": "meRiyadh",
+    "year": 2023,
+    "kind": "Diplomacy",
+    "actors": [
+      "SAU",
+      "IRN",
+      "CHN"
+    ],
+    "title": "Saudi Arabia and Iran agree to restore ties",
+    "detail": "At talks in Beijing, Saudi Arabia and Iran agreed to resume diplomatic relations and reopen embassies. China hosted the talks.",
+    "url": "https://www.mfa.gov.cn/eng./zy/gb/202405/t20240531_11367487.html",
+    "source": "China · Joint trilateral statement",
+    "ucdp": null
+  },
+  {
+    "key": "meTalks",
+    "year": 2023,
+    "kind": "Diplomacy",
+    "actors": [
+      "SAU",
+      "OMN",
+      "YEM"
+    ],
+    "title": "Talks in Sana’a",
+    "detail": "Saudi and Omani representatives travelled to Sana’a for talks supporting peace efforts in Yemen.",
+    "url": "https://digitallibrary.un.org/record/4009194/files/S_PV.9304-EN.pdf#page=3",
+    "source": "UN Security Council · S/PV.9304",
+    "ucdp": null
+  },
+  {
+    "key": "meSyria",
+    "year": 2023,
+    "kind": "Diplomacy",
+    "actors": [
+      "SYR",
+      "EGY"
+    ],
+    "title": "Syria returns to the Arab League",
+    "detail": "The League readmitted Syria at the May meeting in Cairo. Egypt is included as the host.",
+    "url": "https://documents.un.org/doc/undoc/gen/g23/155/49/pdf/g2315549.pdf#page=4",
+    "source": "UN Human Rights Council",
+    "ucdp": null
+  },
+  {
+    "key": "meAnkara",
+    "year": 2023,
+    "kind": "Diplomacy",
+    "actors": [
+      "TUR",
+      "EGY"
+    ],
+    "title": "Ambassador-level relations restored",
+    "detail": "Egypt and Türkiye announced the appointment of ambassadors in July.",
+    "url": "https://www.mfa.gov.tr/no_-164_-turkiye-misir--ortak--aciklamasi.en.mfa",
+    "source": "Türkiye · Joint declaration",
+    "ucdp": null
+  },
+  {
+    "key": "mePause",
+    "year": 2023,
+    "kind": "Diplomacy",
+    "actors": [
+      "EGY",
+      "QAT",
+      "ISR",
+      "PSE"
+    ],
+    "title": "Gaza pause and hostage-release agreement",
+    "detail": "Egypt, Qatar and the United States helped facilitate the November agreement. The Palestine link identifies Gaza, not a signatory.",
+    "url": "https://www.un.org/unispal/document/statement-by-un-special-coordinator-for-the-middle-east-peace-process-tor-wennesland-on-the-agreement-to-release-hostages/",
+    "source": "UN Special Coordinator",
+    "ucdp": null
+  },
+  {
+    "key": "meLebanon",
+    "year": 2024,
+    "kind": "Agreement",
+    "actors": [
+      "ISR",
+      "LBN"
+    ],
+    "title": "Cessation of hostilities in Lebanon",
+    "detail": "November arrangements outlined steps by Lebanon and Israel to implement Security Council resolution 1701.",
+    "url": "https://digitallibrary.un.org/record/4068549/files/S_2024_870-EN.pdf#page=2",
+    "source": "UN Security Council · S/2024/870",
+    "ucdp": null
+  },
+  {
+    "key": "mePak",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "SAU",
+      "PAK"
+    ],
+    "title": "Saudi–Pakistan investment conference",
+    "detail": "The foreign ministers co-chaired an investment conference during the April Saudi delegation visit to Pakistan.",
+    "url": "https://www.mofa.gov.pk/press-releases/visit-of-saudi-foreign-minister-to-pakistan",
+    "source": "Pakistan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "meGCC",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "SAU",
+      "KWT",
+      "BHR",
+      "OMN",
+      "ARE",
+      "QAT"
+    ],
+    "title": "GCC summit in Kuwait",
+    "detail": "Representatives of the six member states met in Kuwait on 1 December for the 45th session of the Supreme Council.",
+    "url": "https://www.gcc-sg.org/en/MediaCenter/News/Pages/news2024-12-1-3.aspx",
+    "source": "GCC Secretariat",
+    "ucdp": null
+  },
+  {
+    "key": "ucdp222y2022",
+    "year": 2022,
+    "kind": "War",
+    "actors": [],
+    "title": "Myanmar • conflict over government",
+    "detail": "Regional context outside the 27-country atlas. Intensity applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 222",
+    "ucdp": 222
+  },
+  {
+    "key": "ucdp222y2023",
+    "year": 2023,
+    "kind": "War",
+    "actors": [],
+    "title": "Myanmar • conflict over government",
+    "detail": "Regional context outside the 27-country atlas. Intensity applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 222",
+    "ucdp": 222
+  },
+  {
+    "key": "ucdp222y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [],
+    "title": "Myanmar • conflict over government",
+    "detail": "Regional context outside the 27-country atlas. Intensity applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 222",
+    "ucdp": 222
+  },
+  {
+    "key": "ucdp333y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [],
+    "title": "Afghanistan • conflict over government",
+    "detail": "Regional context outside the 27-country atlas. Intensity applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 333",
+    "ucdp": 333
+  },
+  {
+    "key": "ucdp333y2021",
+    "year": 2021,
+    "kind": "War",
+    "actors": [],
+    "title": "Afghanistan • conflict over government",
+    "detail": "Regional context outside the 27-country atlas. Intensity applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 333",
+    "ucdp": 333
+  }
+]

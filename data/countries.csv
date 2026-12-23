@@ -1,0 +1,13 @@
+code,iso2,map_id,name,capital,region,currency,lon,lat
+PAK,PK,586,Pakistan,Islamabad,South Asia,PKR,68.8,29.8
+IND,IN,356,India,New Delhi,South Asia,INR,78.6,21.4
+CHN,CN,156,China,Beijing,East Asia,CNY,104,35
+KAZ,KZ,398,Kazakhstan,Astana,Central Asia,KZT,67,48
+IRN,IR,364,Iran,Tehran,Western Asia,IRR,53.7,32
+JPN,JP,392,Japan,Tokyo,East Asia,JPY,139,36
+KOR,KR,410,South Korea,Seoul,East Asia,KRW,127.6,36.1
+BGD,BD,50,Bangladesh,Dhaka,South Asia,BDT,90.3,23.6
+THA,TH,764,Thailand,Bangkok,Southeast Asia,THB,100,15.1
+MYS,MY,458,Malaysia,Kuala Lumpur,Southeast Asia,MYR,102,4.3
+IDN,ID,360,Indonesia,Jakarta,Southeast Asia,IDR,116,-3
+VNM,VN,704,Vietnam,Hanoi,Southeast Asia,VND,108.1,14.7

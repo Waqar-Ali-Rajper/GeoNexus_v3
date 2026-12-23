@@ -1,0 +1,260 @@
+[
+  {
+    "country": "SAU",
+    "org": "GCC",
+    "since": 1981,
+    "source": "gcc"
+  },
+  {
+    "country": "BHR",
+    "org": "GCC",
+    "since": 1981,
+    "source": "gcc"
+  },
+  {
+    "country": "QAT",
+    "org": "GCC",
+    "since": 1981,
+    "source": "gcc"
+  },
+  {
+    "country": "KWT",
+    "org": "GCC",
+    "since": 1981,
+    "source": "gcc"
+  },
+  {
+    "country": "OMN",
+    "org": "GCC",
+    "since": 1981,
+    "source": "gcc"
+  },
+  {
+    "country": "ARE",
+    "org": "GCC",
+    "since": 1981,
+    "source": "gcc"
+  },
+  {
+    "country": "EGY",
+    "org": "LAS",
+    "since": 1945,
+    "source": "las"
+  },
+  {
+    "country": "IRQ",
+    "org": "LAS",
+    "since": 1945,
+    "source": "las"
+  },
+  {
+    "country": "LBN",
+    "org": "LAS",
+    "since": 1945,
+    "source": "las"
+  },
+  {
+    "country": "SAU",
+    "org": "LAS",
+    "since": 1945,
+    "source": "las"
+  },
+  {
+    "country": "JOR",
+    "org": "LAS",
+    "since": 1945,
+    "source": "las"
+  },
+  {
+    "country": "YEM",
+    "org": "LAS",
+    "since": 1945,
+    "source": "las"
+  },
+  {
+    "country": "KWT",
+    "org": "LAS",
+    "since": 1961,
+    "source": "las"
+  },
+  {
+    "country": "ARE",
+    "org": "LAS",
+    "since": 1971,
+    "source": "las"
+  },
+  {
+    "country": "BHR",
+    "org": "LAS",
+    "since": 1971,
+    "source": "las"
+  },
+  {
+    "country": "OMN",
+    "org": "LAS",
+    "since": 1971,
+    "source": "las"
+  },
+  {
+    "country": "QAT",
+    "org": "LAS",
+    "since": 1971,
+    "source": "las"
+  },
+  {
+    "country": "PSE",
+    "org": "LAS",
+    "since": 1976,
+    "source": "las"
+  },
+  {
+    "country": "SYR",
+    "org": "LAS",
+    "since": 2023,
+    "source": "las23"
+  },
+  {
+    "country": "JOR",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "IDN",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "IRN",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "PAK",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "TUR",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "SAU",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "PSE",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "KWT",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "LBN",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "MYS",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "EGY",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "YEM",
+    "org": "OIC",
+    "since": 1969,
+    "source": "oic"
+  },
+  {
+    "country": "ARE",
+    "org": "OIC",
+    "since": 1972,
+    "source": "oic"
+  },
+  {
+    "country": "BHR",
+    "org": "OIC",
+    "since": 1972,
+    "source": "oic"
+  },
+  {
+    "country": "OMN",
+    "org": "OIC",
+    "since": 1972,
+    "source": "oic"
+  },
+  {
+    "country": "QAT",
+    "org": "OIC",
+    "since": 1972,
+    "source": "oic"
+  },
+  {
+    "country": "BGD",
+    "org": "OIC",
+    "since": 1974,
+    "source": "oic"
+  },
+  {
+    "country": "IRQ",
+    "org": "OIC",
+    "since": 1975,
+    "source": "oic"
+  },
+  {
+    "country": "KAZ",
+    "org": "OIC",
+    "since": 1995,
+    "source": "oic"
+  },
+  {
+    "country": "SAU",
+    "org": "OPEC",
+    "since": 1960,
+    "source": "opec"
+  },
+  {
+    "country": "IRN",
+    "org": "OPEC",
+    "since": 1960,
+    "source": "opec"
+  },
+  {
+    "country": "IRQ",
+    "org": "OPEC",
+    "since": 1960,
+    "source": "opec"
+  },
+  {
+    "country": "KWT",
+    "org": "OPEC",
+    "since": 1960,
+    "source": "opec"
+  },
+  {
+    "country": "ARE",
+    "org": "OPEC",
+    "since": 1967,
+    "source": "opec"
+  }
+]

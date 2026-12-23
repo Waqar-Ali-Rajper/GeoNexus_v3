@@ -1,0 +1,1039 @@
+[
+  {
+    "key": "ucdp11639y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Durand Line border conflict",
+    "detail": "Afghanistan and Pakistan.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 11639",
+    "ucdp": 11639
+  },
+  {
+    "key": "ucdp13604y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [],
+    "title": "Syria • Islamic State",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13604",
+    "ucdp": 13604
+  },
+  {
+    "key": "ucdp13936y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Armed conflict with Islamic State",
+    "detail": "Pakistan and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13936",
+    "ucdp": 13936
+  },
+  {
+    "key": "ucdp13936y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Armed conflict with Islamic State",
+    "detail": "Pakistan and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13936",
+    "ucdp": 13936
+  },
+  {
+    "key": "ucdp13936y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Armed conflict with Islamic State",
+    "detail": "Pakistan and Islamic State.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 13936",
+    "ucdp": 13936
+  },
+  {
+    "key": "ucdp14609y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp14609y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Iran–Israel confrontation",
+    "detail": "Iran and Israel.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 14609",
+    "ucdp": 14609
+  },
+  {
+    "key": "ucdp218y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND",
+      "PAK"
+    ],
+    "title": "Kashmir • interstate fighting",
+    "detail": "India and Pakistan.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 218",
+    "ucdp": 218
+  },
+  {
+    "key": "ucdp222y2022",
+    "year": 2022,
+    "kind": "War",
+    "actors": [],
+    "title": "Myanmar • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 222",
+    "ucdp": 222
+  },
+  {
+    "key": "ucdp222y2023",
+    "year": 2023,
+    "kind": "War",
+    "actors": [],
+    "title": "Myanmar • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 222",
+    "ucdp": 222
+  },
+  {
+    "key": "ucdp222y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [],
+    "title": "Myanmar • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 222",
+    "ucdp": 222
+  },
+  {
+    "key": "ucdp227y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Maoist insurgency",
+    "detail": "India and CPI (Maoist).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 227",
+    "ucdp": 227
+  },
+  {
+    "key": "ucdp227y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Maoist insurgency",
+    "detail": "India and CPI (Maoist).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 227",
+    "ucdp": 227
+  },
+  {
+    "key": "ucdp227y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Maoist insurgency",
+    "detail": "India and CPI (Maoist).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 227",
+    "ucdp": 227
+  },
+  {
+    "key": "ucdp227y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Maoist insurgency",
+    "detail": "India and CPI (Maoist).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 227",
+    "ucdp": 227
+  },
+  {
+    "key": "ucdp227y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Maoist insurgency",
+    "detail": "India and CPI (Maoist).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 227",
+    "ucdp": 227
+  },
+  {
+    "key": "ucdp230y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [],
+    "title": "Yemen • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp230y2021",
+    "year": 2021,
+    "kind": "War",
+    "actors": [],
+    "title": "Yemen • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp230y2022",
+    "year": 2022,
+    "kind": "War",
+    "actors": [],
+    "title": "Yemen • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 230",
+    "ucdp": 230
+  },
+  {
+    "key": "ucdp234y2023",
+    "year": 2023,
+    "kind": "War",
+    "actors": [],
+    "title": "Israel–Palestine conflict",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 234",
+    "ucdp": 234
+  },
+  {
+    "key": "ucdp234y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [],
+    "title": "Israel–Palestine conflict",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 234",
+    "ucdp": 234
+  },
+  {
+    "key": "ucdp274y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "CHN",
+      "IND"
+    ],
+    "title": "China–India border fighting",
+    "detail": "China and India.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 274",
+    "ucdp": 274
+  },
+  {
+    "key": "ucdp291y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IDN"
+    ],
+    "title": "West Papua conflict",
+    "detail": "Indonesia and the Free Papua Movement (OPM).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 291",
+    "ucdp": 291
+  },
+  {
+    "key": "ucdp291y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "IDN"
+    ],
+    "title": "West Papua conflict",
+    "detail": "Indonesia and the Free Papua Movement (OPM).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 291",
+    "ucdp": 291
+  },
+  {
+    "key": "ucdp291y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "IDN"
+    ],
+    "title": "West Papua conflict",
+    "detail": "Indonesia and the Free Papua Movement (OPM).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 291",
+    "ucdp": 291
+  },
+  {
+    "key": "ucdp291y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "IDN"
+    ],
+    "title": "West Papua conflict",
+    "detail": "Indonesia and the Free Papua Movement (OPM).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 291",
+    "ucdp": 291
+  },
+  {
+    "key": "ucdp291y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "IDN"
+    ],
+    "title": "West Papua conflict",
+    "detail": "Indonesia and the Free Papua Movement (OPM).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 291",
+    "ucdp": 291
+  },
+  {
+    "key": "ucdp299y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [],
+    "title": "Syria • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp299y2023",
+    "year": 2023,
+    "kind": "War",
+    "actors": [],
+    "title": "Syria • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp299y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [],
+    "title": "Syria • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 299",
+    "ucdp": 299
+  },
+  {
+    "key": "ucdp325y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Balochistan insurgency",
+    "detail": "Pakistan and Baloch Raaji Aajoi Sangar (BRAS).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 325",
+    "ucdp": 325
+  },
+  {
+    "key": "ucdp325y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Balochistan insurgency",
+    "detail": "Pakistan and Baloch Raaji Aajoi Sangar (BRAS).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 325",
+    "ucdp": 325
+  },
+  {
+    "key": "ucdp325y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Balochistan insurgency",
+    "detail": "Pakistan and Baloch Raaji Aajoi Sangar (BRAS).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 325",
+    "ucdp": 325
+  },
+  {
+    "key": "ucdp325y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Balochistan insurgency",
+    "detail": "Pakistan and Baloch Raaji Aajoi Sangar (BRAS).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 325",
+    "ucdp": 325
+  },
+  {
+    "key": "ucdp325y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Balochistan insurgency",
+    "detail": "Pakistan and Baloch Raaji Aajoi Sangar (BRAS).",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 325",
+    "ucdp": 325
+  },
+  {
+    "key": "ucdp333y2020",
+    "year": 2020,
+    "kind": "War",
+    "actors": [],
+    "title": "Afghanistan • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 333",
+    "ucdp": 333
+  },
+  {
+    "key": "ucdp333y2021",
+    "year": 2021,
+    "kind": "War",
+    "actors": [],
+    "title": "Afghanistan • conflict over government",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 333",
+    "ucdp": 333
+  },
+  {
+    "key": "ucdp338y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Armed opposition in Iran",
+    "detail": "Iran and PJAK.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 338",
+    "ucdp": 338
+  },
+  {
+    "key": "ucdp338y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Armed opposition in Iran",
+    "detail": "Iran and PJAK.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 338",
+    "ucdp": 338
+  },
+  {
+    "key": "ucdp338y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Armed opposition in Iran",
+    "detail": "Iran and Jaish al-Adl.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 338",
+    "ucdp": 338
+  },
+  {
+    "key": "ucdp338y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "IRN"
+    ],
+    "title": "Armed opposition in Iran",
+    "detail": "Iran and Jaish al-Adl.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 338",
+    "ucdp": 338
+  },
+  {
+    "key": "ucdp364y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Kashmir • insurgency",
+    "detail": "India and Kashmir insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 364",
+    "ucdp": 364
+  },
+  {
+    "key": "ucdp364y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Kashmir • insurgency",
+    "detail": "India and Kashmir insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 364",
+    "ucdp": 364
+  },
+  {
+    "key": "ucdp364y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Kashmir • insurgency",
+    "detail": "India and Kashmir insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 364",
+    "ucdp": 364
+  },
+  {
+    "key": "ucdp364y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Kashmir • insurgency",
+    "detail": "India and Kashmir insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 364",
+    "ucdp": 364
+  },
+  {
+    "key": "ucdp364y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "IND"
+    ],
+    "title": "Kashmir • insurgency",
+    "detail": "India and Kashmir insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 364",
+    "ucdp": 364
+  },
+  {
+    "key": "ucdp404y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Pakistan • conflict with the TTP",
+    "detail": "Pakistan and armed groups including Tehrik-i-Taliban Pakistan (TTP). UCDP lists TTP as the organized opposition.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 404",
+    "ucdp": 404
+  },
+  {
+    "key": "ucdp404y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Pakistan • conflict with the TTP",
+    "detail": "Pakistan and armed groups including Tehrik-i-Taliban Pakistan (TTP). UCDP lists TTP as the organized opposition.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 404",
+    "ucdp": 404
+  },
+  {
+    "key": "ucdp404y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Pakistan • conflict with the TTP",
+    "detail": "Pakistan and armed groups including Tehrik-i-Taliban Pakistan (TTP). UCDP lists TTP as the organized opposition.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 404",
+    "ucdp": 404
+  },
+  {
+    "key": "ucdp404y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Pakistan • conflict with the TTP and related groups",
+    "detail": "Pakistan and armed groups including Tehrik-i-Taliban Pakistan (TTP). UCDP lists HGB, TJP, TTP as the organized opposition.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 404",
+    "ucdp": 404
+  },
+  {
+    "key": "ucdp404y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [
+      "PAK"
+    ],
+    "title": "Pakistan • conflict with the TTP and related groups",
+    "detail": "Pakistan and armed groups including Tehrik-i-Taliban Pakistan (TTP). UCDP lists HGB, TTP as the organized opposition.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 404",
+    "ucdp": 404
+  },
+  {
+    "key": "ucdp423y2020",
+    "year": 2020,
+    "kind": "Armed conflict",
+    "actors": [
+      "THA"
+    ],
+    "title": "Southern Thailand insurgency",
+    "detail": "Thailand and Patani insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 423",
+    "ucdp": 423
+  },
+  {
+    "key": "ucdp423y2021",
+    "year": 2021,
+    "kind": "Armed conflict",
+    "actors": [
+      "THA"
+    ],
+    "title": "Southern Thailand insurgency",
+    "detail": "Thailand and Patani insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 423",
+    "ucdp": 423
+  },
+  {
+    "key": "ucdp423y2022",
+    "year": 2022,
+    "kind": "Armed conflict",
+    "actors": [
+      "THA"
+    ],
+    "title": "Southern Thailand insurgency",
+    "detail": "Thailand and Patani insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 423",
+    "ucdp": 423
+  },
+  {
+    "key": "ucdp423y2023",
+    "year": 2023,
+    "kind": "Armed conflict",
+    "actors": [
+      "THA"
+    ],
+    "title": "Southern Thailand insurgency",
+    "detail": "Thailand and Patani insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 423",
+    "ucdp": 423
+  },
+  {
+    "key": "ucdp423y2024",
+    "year": 2024,
+    "kind": "Armed conflict",
+    "actors": [
+      "THA"
+    ],
+    "title": "Southern Thailand insurgency",
+    "detail": "Thailand and Patani insurgents.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 423",
+    "ucdp": 423
+  },
+  {
+    "key": "ucdp426y2024",
+    "year": 2024,
+    "kind": "War",
+    "actors": [],
+    "title": "Israel and Hezbollah • southern Lebanon",
+    "detail": "Regional context outside the 12-country pilot. The classification applies to this conflict in the selected year.",
+    "url": "https://ucdp.uu.se/downloads/olddw.html",
+    "source": "UCDP/PRIO 25.1 · 426",
+    "ucdp": 426
+  },
+  {
+    "key": "evt60",
+    "year": 2021,
+    "kind": "Diplomacy",
+    "actors": [
+      "PAK",
+      "IND"
+    ],
+    "title": "Line of Control ceasefire",
+    "detail": "The two military operations chiefs reaffirmed compliance with existing ceasefire agreements in February.",
+    "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1700682",
+    "source": "India · Joint statement",
+    "ucdp": null
+  },
+  {
+    "key": "evt61",
+    "year": 2021,
+    "kind": "Agreement",
+    "actors": [
+      "IRN",
+      "CHN"
+    ],
+    "title": "Long-term cooperation plan",
+    "detail": "Iran and China signed a 25-year framework for cooperation in March.",
+    "url": "https://www.investing.com/news/commodities-news/iran-china-sign-25year-cooperation-accord-live-tv-2459131",
+    "source": "Reuters",
+    "ucdp": null
+  },
+  {
+    "key": "evt62",
+    "year": 2021,
+    "kind": "Agreement",
+    "actors": [
+      "JPN",
+      "IDN"
+    ],
+    "title": "Defence equipment agreement",
+    "detail": "Japan and Indonesia signed an agreement on transferring defence equipment and technology in March.",
+    "url": "https://www.mofa.go.jp/mofaj/files/100169288.pdf",
+    "source": "Japan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt63",
+    "year": 2022,
+    "kind": "Agreement",
+    "actors": [
+      "BGD",
+      "IND"
+    ],
+    "title": "Kushiyara River water sharing",
+    "detail": "A bilateral memorandum set out dry-season withdrawals from a shared part of the river.",
+    "url": "https://www.mea.gov.in/Portal/LegalTreatiesDoc/BG22B3856.pdf",
+    "source": "India · External affairs ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt64",
+    "year": 2022,
+    "kind": "Diplomacy",
+    "actors": [
+      "PAK",
+      "KAZ"
+    ],
+    "title": "Foreign ministers met in Tashkent",
+    "detail": "The ministers discussed bilateral relations alongside the SCO foreign ministers’ meeting.",
+    "url": "https://mofa.gov.pk/press-releases/foreign-minister-meets-the-foreign-minister-of-kazakhstan-on-the-sidelines-of-sco-council-of-foreign-minister-being-held-in-tashkent",
+    "source": "Pakistan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt65",
+    "year": 2023,
+    "kind": "Diplomacy",
+    "actors": [
+      "JPN",
+      "KOR"
+    ],
+    "title": "Shuttle diplomacy resumed",
+    "detail": "Prime Minister Kishida visited Seoul in May following President Yoon’s March visit to Tokyo.",
+    "url": "https://www.mofa.go.jp/a_o/na/kr/page1e_000663.html",
+    "source": "Japan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt66",
+    "year": 2023,
+    "kind": "Agreement",
+    "actors": [
+      "JPN",
+      "VNM"
+    ],
+    "title": "Strategic partnership upgraded",
+    "detail": "Japan and Vietnam raised their bilateral ties to a comprehensive strategic partnership.",
+    "url": "https://www.mofa.go.jp/mofaj/files/100588780.pdf",
+    "source": "Japan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt67",
+    "year": 2024,
+    "kind": "Border strikes",
+    "actors": [
+      "IRN",
+      "PAK"
+    ],
+    "title": "Cross-border strikes and de-escalation",
+    "detail": "In January both countries struck targets across the border. Their foreign ministers subsequently agreed to strengthen security cooperation.",
+    "url": "https://apnews.com/article/84082a61517bc8ad518d6fa561fdd3bc",
+    "source": "Associated Press",
+    "ucdp": null
+  },
+  {
+    "key": "evt68",
+    "year": 2024,
+    "kind": "Agreement",
+    "actors": [
+      "CHN",
+      "IND"
+    ],
+    "title": "Border patrol agreement",
+    "detail": "An October arrangement covered patrolling at Depsang and Demchok and led to disengagement in these areas.",
+    "url": "https://sansad.in/getFile/annex/266/AU1199_GhqnsS.pdf?source=pqars",
+    "source": "India · Parliament",
+    "ucdp": null
+  },
+  {
+    "key": "evt69",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "PAK",
+      "CHN"
+    ],
+    "title": "Economic corridor talks",
+    "detail": "Premier Li Qiang visited Pakistan in October. The two governments outlined cooperation on the China–Pakistan Economic Corridor.",
+    "url": "https://mofa.gov.pk/press-releases/joint-statement-between-the-islamic-republic-of-pakistan-and-the-peoples-republic-of-china-2",
+    "source": "Pakistan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt70",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "PAK",
+      "MYS"
+    ],
+    "title": "Malaysian prime minister visited Pakistan",
+    "detail": "Prime Minister Anwar Ibrahim visited Pakistan in October at the invitation of Shehbaz Sharif.",
+    "url": "https://mofa.gov.pk/press-releases/transcript-of-the-weekly-press-briefing-by-the-spokesperson-on-monday-07-october-2024?mission=media-briefings",
+    "source": "Pakistan · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt71",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "THA",
+      "BGD"
+    ],
+    "title": "Bilateral talks in Bangkok",
+    "detail": "The leaders discussed closer trade relations and signed a letter of intent on free-trade negotiations.",
+    "url": "https://www.mfa.go.th/en/content/pm-meets-with-pm-of-bangladesh-2024-2",
+    "source": "Thailand · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt72",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "THA",
+      "MYS"
+    ],
+    "title": "Annual bilateral consultation",
+    "detail": "The two prime ministers held their seventh annual consultation in Putrajaya in December.",
+    "url": "https://www.kln.gov.my/web/guest/post/joint-press-statement-the-7th-annual-consultation-between-the-prime-minister-of-malaysia-and-the-prime-minister-of-thailand-16-december-2024",
+    "source": "Malaysia · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt73",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "KAZ",
+      "CHN"
+    ],
+    "title": "Presidential talks in Kazakhstan",
+    "detail": "Presidents Tokayev and Xi held bilateral talks during Xi’s July state visit.",
+    "url": "https://www.akorda.kz/ru/kasym-zhomart-tokaev-i-si-czinpin-proveli-brifing-dlya-predstaviteley-smi-363757",
+    "source": "Kazakhstan · Presidency",
+    "ucdp": null
+  },
+  {
+    "key": "evt74",
+    "year": 2024,
+    "kind": "Diplomacy",
+    "actors": [
+      "MYS",
+      "CHN"
+    ],
+    "title": "Fifty years of diplomatic ties",
+    "detail": "Malaysia and China issued a joint statement on the fiftieth anniversary of diplomatic relations.",
+    "url": "https://www.kln.gov.my/web/guest/post/joint-statement-between-the-people-s-republic-of-china-and-malaysia-on-deepening-the-comprehensive-strategic-partnership-towards-china-malaysia-commun",
+    "source": "Malaysia · Foreign ministry",
+    "ucdp": null
+  },
+  {
+    "key": "evt75",
+    "year": 2020,
+    "kind": "Agreement",
+    "actors": [
+      "CHN",
+      "JPN",
+      "KOR",
+      "THA",
+      "VNM",
+      "MYS",
+      "IDN"
+    ],
+    "title": "RCEP signed",
+    "detail": "These pilot economies signed the Regional Comprehensive Economic Partnership in November.",
+    "url": "https://www.dfat.gov.au/trade/agreements/in-force/rcep",
+    "source": "Australia · DFAT",
+    "ucdp": null
+  },
+  {
+    "key": "evt76",
+    "year": 2022,
+    "kind": "Agreement",
+    "actors": [
+      "CHN",
+      "JPN",
+      "KOR",
+      "THA",
+      "VNM",
+      "MYS"
+    ],
+    "title": "RCEP in force",
+    "detail": "These pilot economies were covered by the regional trade agreement by year-end. Indonesia joined the in-force group in 2023.",
+    "url": "https://www.dfat.gov.au/trade/agreements/in-force/rcep",
+    "source": "Australia · DFAT",
+    "ucdp": null
+  },
+  {
+    "key": "evt77",
+    "year": 2023,
+    "kind": "Agreement",
+    "actors": [
+      "CHN",
+      "JPN",
+      "KOR",
+      "THA",
+      "VNM",
+      "MYS",
+      "IDN"
+    ],
+    "title": "RCEP in force",
+    "detail": "These pilot economies were covered by the regional trade agreement by year-end. Indonesia joined the in-force group in 2023.",
+    "url": "https://www.dfat.gov.au/trade/agreements/in-force/rcep",
+    "source": "Australia · DFAT",
+    "ucdp": null
+  },
+  {
+    "key": "evt78",
+    "year": 2024,
+    "kind": "Agreement",
+    "actors": [
+      "CHN",
+      "JPN",
+      "KOR",
+      "THA",
+      "VNM",
+      "MYS",
+      "IDN"
+    ],
+    "title": "RCEP in force",
+    "detail": "These pilot economies were covered by the regional trade agreement by year-end. Indonesia joined the in-force group in 2023.",
+    "url": "https://www.dfat.gov.au/trade/agreements/in-force/rcep",
+    "source": "Australia · DFAT",
+    "ucdp": null
+  }
+]

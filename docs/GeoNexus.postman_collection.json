@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "GeoNexus 3.0 local API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base",
+      "value": "http://127.0.0.1:4100/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "Database and graph health",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/health"
+      }
+    },
+    {
+      "name": "Atlas in 2022",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/atlas/2022"
+      }
+    },
+    {
+      "name": "Atlas in 2023",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/atlas/2023"
+      }
+    },
+    {
+      "name": "Atlas in 2024",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/atlas/2024"
+      }
+    },
+    {
+      "name": "Common markets",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/compare/PAK/IND/2022"
+      }
+    },
+    {
+      "name": "Three-link paths",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/paths/PAK/2024"
+      }
+    },
+    {
+      "name": "Compare Saudi Arabia and UAE",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/compare/SAU/ARE/2024"
+      }
+    },
+    {
+      "name": "UAE membership and exports",
+      "request": {
+        "method": "GET",
+        "url": "{{base}}/paths/ARE/2024"
+      }
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+[
+  {
+    "code": "SAU",
+    "iso2": "SA",
+    "map_id": 682,
+    "name": "Saudi Arabia",
+    "capital": "Riyadh",
+    "region": "Western Asia",
+    "currency": "SAR",
+    "lon": 44.5,
+    "lat": 23.6
+  },
+  {
+    "code": "ARE",
+    "iso2": "AE",
+    "map_id": 784,
+    "name": "United Arab Emirates",
+    "capital": "Abu Dhabi",
+    "region": "Western Asia",
+    "currency": "AED",
+    "lon": 54.4,
+    "lat": 23.65
+  },
+  {
+    "code": "QAT",
+    "iso2": "QA",
+    "map_id": 634,
+    "name": "Qatar",
+    "capital": "Doha",
+    "region": "Western Asia",
+    "currency": "QAR",
+    "lon": 51.22,
+    "lat": 25.27
+  },
+  {
+    "code": "KWT",
+    "iso2": "KW",
+    "map_id": 414,
+    "name": "Kuwait",
+    "capital": "Kuwait City",
+    "region": "Western Asia",
+    "currency": "KWD",
+    "lon": 47.65,
+    "lat": 29.3
+  },
+  {
+    "code": "BHR",
+    "iso2": "BH",
+    "map_id": 48,
+    "name": "Bahrain",
+    "capital": "Manama",
+    "region": "Western Asia",
+    "currency": "BHD",
+    "lon": 50.55,
+    "lat": 26.05
+  },
+  {
+    "code": "OMN",
+    "iso2": "OM",
+    "map_id": 512,
+    "name": "Oman",
+    "capital": "Muscat",
+    "region": "Western Asia",
+    "currency": "OMR",
+    "lon": 57.3,
+    "lat": 21.1
+  },
+  {
+    "code": "IRQ",
+    "iso2": "IQ",
+    "map_id": 368,
+    "name": "Iraq",
+    "capital": "Baghdad",
+    "region": "Western Asia",
+    "currency": "IQD",
+    "lon": 43.7,
+    "lat": 33.1
+  },
+  {
+    "code": "SYR",
+    "iso2": "SY",
+    "map_id": 760,
+    "name": "Syria",
+    "capital": "Damascus",
+    "region": "Western Asia",
+    "currency": "SYP",
+    "lon": 38.8,
+    "lat": 35.1
+  },
+  {
+    "code": "LBN",
+    "iso2": "LB",
+    "map_id": 422,
+    "name": "Lebanon",
+    "capital": "Beirut",
+    "region": "Western Asia",
+    "currency": "LBP",
+    "lon": 35.85,
+    "lat": 33.96
+  },
+  {
+    "code": "JOR",
+    "iso2": "JO",
+    "map_id": 400,
+    "name": "Jordan",
+    "capital": "Amman",
+    "region": "Western Asia",
+    "currency": "JOD",
+    "lon": 36.65,
+    "lat": 31.2
+  },
+  {
+    "code": "PSE",
+    "iso2": "PS",
+    "map_id": 275,
+    "name": "Palestine",
+    "capital": "East Jerusalem (claimed) · Ramallah (administrative)",
+    "region": "Western Asia",
+    "currency": "ILS / JOD / USD",
+    "lon": 35.22,
+    "lat": 32.0
+  },
+  {
+    "code": "ISR",
+    "iso2": "IL",
+    "map_id": 376,
+    "name": "Israel",
+    "capital": "Jerusalem (status disputed)",
+    "region": "Western Asia",
+    "currency": "ILS",
+    "lon": 34.8,
+    "lat": 30.75
+  },
+  {
+    "code": "YEM",
+    "iso2": "YE",
+    "map_id": 887,
+    "name": "Yemen",
+    "capital": "Sana’a · Aden (temporary seat)",
+    "region": "Western Asia",
+    "currency": "YER",
+    "lon": 47.4,
+    "lat": 15.6
+  },
+  {
+    "code": "TUR",
+    "iso2": "TR",
+    "map_id": 792,
+    "name": "Türkiye",
+    "capital": "Ankara",
+    "region": "Western Asia",
+    "currency": "TRY",
+    "lon": 34.9,
+    "lat": 39.1
+  },
+  {
+    "code": "EGY",
+    "iso2": "EG",
+    "map_id": 818,
+    "name": "Egypt",
+    "capital": "Cairo",
+    "region": "North Africa",
+    "currency": "EGP",
+    "lon": 29.6,
+    "lat": 26.7
+  }
+]

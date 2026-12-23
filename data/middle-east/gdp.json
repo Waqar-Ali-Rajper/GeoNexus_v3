@@ -1,0 +1,452 @@
+[
+  {
+    "country": "ARE",
+    "year": 2020,
+    "gdp": 357161776271,
+    "source": "gdp"
+  },
+  {
+    "country": "ARE",
+    "year": 2021,
+    "gdp": 422441282436,
+    "source": "gdp"
+  },
+  {
+    "country": "ARE",
+    "year": 2022,
+    "gdp": 511403404642,
+    "source": "gdp"
+  },
+  {
+    "country": "ARE",
+    "year": 2023,
+    "gdp": 522622268401,
+    "source": "gdp"
+  },
+  {
+    "country": "ARE",
+    "year": 2024,
+    "gdp": 552324919096,
+    "source": "gdp"
+  },
+  {
+    "country": "BHR",
+    "year": 2020,
+    "gdp": 35837632979,
+    "source": "gdp"
+  },
+  {
+    "country": "BHR",
+    "year": 2021,
+    "gdp": 40840212766,
+    "source": "gdp"
+  },
+  {
+    "country": "BHR",
+    "year": 2022,
+    "gdp": 46458191489,
+    "source": "gdp"
+  },
+  {
+    "country": "BHR",
+    "year": 2023,
+    "gdp": 46192260638,
+    "source": "gdp"
+  },
+  {
+    "country": "BHR",
+    "year": 2024,
+    "gdp": 47210732713,
+    "source": "gdp"
+  },
+  {
+    "country": "EGY",
+    "year": 2020,
+    "gdp": 383817841547,
+    "source": "gdp"
+  },
+  {
+    "country": "EGY",
+    "year": 2021,
+    "gdp": 424671765456,
+    "source": "gdp"
+  },
+  {
+    "country": "EGY",
+    "year": 2022,
+    "gdp": 476747720365,
+    "source": "gdp"
+  },
+  {
+    "country": "EGY",
+    "year": 2023,
+    "gdp": 395926071448,
+    "source": "gdp"
+  },
+  {
+    "country": "EGY",
+    "year": 2024,
+    "gdp": 389059910593,
+    "source": "gdp"
+  },
+  {
+    "country": "IRQ",
+    "year": 2020,
+    "gdp": 180898797517,
+    "source": "gdp"
+  },
+  {
+    "country": "IRQ",
+    "year": 2021,
+    "gdp": 209691945713,
+    "source": "gdp"
+  },
+  {
+    "country": "IRQ",
+    "year": 2022,
+    "gdp": 287372232138,
+    "source": "gdp"
+  },
+  {
+    "country": "IRQ",
+    "year": 2023,
+    "gdp": 268881051644,
+    "source": "gdp"
+  },
+  {
+    "country": "IRQ",
+    "year": 2024,
+    "gdp": 279641257615,
+    "source": "gdp"
+  },
+  {
+    "country": "ISR",
+    "year": 2020,
+    "gdp": 410908899711,
+    "source": "gdp"
+  },
+  {
+    "country": "ISR",
+    "year": 2021,
+    "gdp": 489735019666,
+    "source": "gdp"
+  },
+  {
+    "country": "ISR",
+    "year": 2022,
+    "gdp": 525157951213,
+    "source": "gdp"
+  },
+  {
+    "country": "ISR",
+    "year": 2023,
+    "gdp": 513393395492,
+    "source": "gdp"
+  },
+  {
+    "country": "ISR",
+    "year": 2024,
+    "gdp": 542284494491,
+    "source": "gdp"
+  },
+  {
+    "country": "JOR",
+    "year": 2020,
+    "gdp": 47931770986,
+    "source": "gdp"
+  },
+  {
+    "country": "JOR",
+    "year": 2021,
+    "gdp": 50702940986,
+    "source": "gdp"
+  },
+  {
+    "country": "JOR",
+    "year": 2022,
+    "gdp": 53516930141,
+    "source": "gdp"
+  },
+  {
+    "country": "JOR",
+    "year": 2023,
+    "gdp": 56123472113,
+    "source": "gdp"
+  },
+  {
+    "country": "JOR",
+    "year": 2024,
+    "gdp": 58618380563,
+    "source": "gdp"
+  },
+  {
+    "country": "KWT",
+    "year": 2020,
+    "gdp": 111045470606,
+    "source": "gdp"
+  },
+  {
+    "country": "KWT",
+    "year": 2021,
+    "gdp": 148350671489,
+    "source": "gdp"
+  },
+  {
+    "country": "KWT",
+    "year": 2022,
+    "gdp": 183502046694,
+    "source": "gdp"
+  },
+  {
+    "country": "KWT",
+    "year": 2023,
+    "gdp": 165462656227,
+    "source": "gdp"
+  },
+  {
+    "country": "KWT",
+    "year": 2024,
+    "gdp": 160903106639,
+    "source": "gdp"
+  },
+  {
+    "country": "LBN",
+    "year": 2020,
+    "gdp": 31712128254,
+    "source": "gdp"
+  },
+  {
+    "country": "LBN",
+    "year": 2021,
+    "gdp": 23131941557,
+    "source": "gdp"
+  },
+  {
+    "country": "LBN",
+    "year": 2022,
+    "gdp": 20992421949,
+    "source": "gdp"
+  },
+  {
+    "country": "LBN",
+    "year": 2023,
+    "gdp": 20078620357,
+    "source": "gdp"
+  },
+  {
+    "country": "LBN",
+    "year": 2024,
+    "gdp": 25971643441,
+    "source": "gdp"
+  },
+  {
+    "country": "OMN",
+    "year": 2020,
+    "gdp": 75909492848,
+    "source": "gdp"
+  },
+  {
+    "country": "OMN",
+    "year": 2021,
+    "gdp": 87323797139,
+    "source": "gdp"
+  },
+  {
+    "country": "OMN",
+    "year": 2022,
+    "gdp": 109852795839,
+    "source": "gdp"
+  },
+  {
+    "country": "OMN",
+    "year": 2023,
+    "gdp": 106174707932,
+    "source": "gdp"
+  },
+  {
+    "country": "OMN",
+    "year": 2024,
+    "gdp": 107137198700,
+    "source": "gdp"
+  },
+  {
+    "country": "PSE",
+    "year": 2020,
+    "gdp": 15531700000,
+    "source": "gdp"
+  },
+  {
+    "country": "PSE",
+    "year": 2021,
+    "gdp": 18109000000,
+    "source": "gdp"
+  },
+  {
+    "country": "PSE",
+    "year": 2022,
+    "gdp": 19165500000,
+    "source": "gdp"
+  },
+  {
+    "country": "PSE",
+    "year": 2023,
+    "gdp": 18635100000,
+    "source": "gdp"
+  },
+  {
+    "country": "PSE",
+    "year": 2024,
+    "gdp": 16016900000,
+    "source": "gdp"
+  },
+  {
+    "country": "QAT",
+    "year": 2020,
+    "gdp": 144411363352,
+    "source": "gdp"
+  },
+  {
+    "country": "QAT",
+    "year": 2021,
+    "gdp": 179732009560,
+    "source": "gdp"
+  },
+  {
+    "country": "QAT",
+    "year": 2022,
+    "gdp": 235709325714,
+    "source": "gdp"
+  },
+  {
+    "country": "QAT",
+    "year": 2023,
+    "gdp": 213002809341,
+    "source": "gdp"
+  },
+  {
+    "country": "QAT",
+    "year": 2024,
+    "gdp": 216294505495,
+    "source": "gdp"
+  },
+  {
+    "country": "SAU",
+    "year": 2020,
+    "gdp": 767951200000,
+    "source": "gdp"
+  },
+  {
+    "country": "SAU",
+    "year": 2021,
+    "gdp": 982661066667,
+    "source": "gdp"
+  },
+  {
+    "country": "SAU",
+    "year": 2022,
+    "gdp": 1239075200000,
+    "source": "gdp"
+  },
+  {
+    "country": "SAU",
+    "year": 2023,
+    "gdp": 1218584800000,
+    "source": "gdp"
+  },
+  {
+    "country": "SAU",
+    "year": 2024,
+    "gdp": 1254140800000,
+    "source": "gdp"
+  },
+  {
+    "country": "SYR",
+    "year": 2020,
+    "gdp": 21239167227,
+    "source": "unGDP"
+  },
+  {
+    "country": "SYR",
+    "year": 2021,
+    "gdp": 33006271497,
+    "source": "unGDP"
+  },
+  {
+    "country": "SYR",
+    "year": 2022,
+    "gdp": 35354913386,
+    "source": "unGDP"
+  },
+  {
+    "country": "SYR",
+    "year": 2023,
+    "gdp": 26190028547,
+    "source": "unGDP"
+  },
+  {
+    "country": "SYR",
+    "year": 2024,
+    "gdp": 17254337085,
+    "source": "unGDP"
+  },
+  {
+    "country": "TUR",
+    "year": 2020,
+    "gdp": 733628247119,
+    "source": "gdp"
+  },
+  {
+    "country": "TUR",
+    "year": 2021,
+    "gdp": 839938668172,
+    "source": "gdp"
+  },
+  {
+    "country": "TUR",
+    "year": 2022,
+    "gdp": 926097476914,
+    "source": "gdp"
+  },
+  {
+    "country": "TUR",
+    "year": 2023,
+    "gdp": 1141242864657,
+    "source": "gdp"
+  },
+  {
+    "country": "TUR",
+    "year": 2024,
+    "gdp": 1359123768774,
+    "source": "gdp"
+  },
+  {
+    "country": "YEM",
+    "year": 2020,
+    "gdp": 9265635139,
+    "source": "unGDP"
+  },
+  {
+    "country": "YEM",
+    "year": 2021,
+    "gdp": 6831937300,
+    "source": "unGDP"
+  },
+  {
+    "country": "YEM",
+    "year": 2022,
+    "gdp": 6424661814,
+    "source": "unGDP"
+  },
+  {
+    "country": "YEM",
+    "year": 2023,
+    "gdp": 5389248420,
+    "source": "unGDP"
+  },
+  {
+    "country": "YEM",
+    "year": 2024,
+    "gdp": 14303921174,
+    "source": "unGDP"
+  }
+]

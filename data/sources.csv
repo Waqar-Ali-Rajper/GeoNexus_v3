@@ -1,0 +1,11 @@
+id,title,url
+pop,World Bank · Population (DataHub mirror),https://github.com/datasets/population/blob/master/data/population.csv
+gdp,World Bank · GDP in current US dollars (DataHub mirror),https://github.com/datasets/gdp/blob/master/data/gdp.csv
+trade,IMF Direction of Trade Statistics · DBnomics,https://db.nomics.world/IMF/DOT
+map,Natural Earth · world-atlas,https://github.com/topojson/world-atlas
+saarc,SAARC Charter,https://www.saarc-sec.org/
+sco,SCO founding declaration,https://eng.sectsco.org/20210917/782639.html
+sco17,SCO · Admission of Pakistan and India,https://eng.sectsco.org/20170615/299812.html
+sco23,SCO · Iranian membership,https://eng.sectsco.org/20230908/UNGA-adopts-a-new-resolution-entitled-Cooperation-between-the-United-Nations-and-the-Shanghai-954979.html
+asean,ASEAN · Member states,https://asean.org/about-asean/
+apec,APEC · Member economies,https://www.apec.org/who-we-are/our-members
